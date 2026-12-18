@@ -1,0 +1,201 @@
+/* ==============================
+   RUNNING CODER - DESIGN SYSTEM
+   ============================== */
+
+
+
+/* Backgrounds */
+:root {
+    /* Backgrounds */
+    --bg: #06101E;
+    --panel: #121826;
+    --card: #182235;
+
+    /* Brand colors */
+    --blue: #29B6F6;
+    --cyan: #22D3EE;
+    --orange: #F97316;
+    --green: #22C55E;
+    --purple: #A855F7;
+
+    /* Text */
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+
+    /* Borders */
+    --line: #1B2B3F;
+}
+
+body {
+    font-family: 'JetBrains Mono', monospace;
+    background: var(--bg);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Background grid */
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(rgba(66, 186, 255, 0.08) 1px,
+            transparent 1px),
+        linear-gradient(90deg,
+            rgba(66, 186, 255, 0.08) 1px,
+            transparent 1px);
+
+    background-size: 42px 42px;
+
+    mask-image: radial-gradient(ellipse at 42% 48%,
+            black 25%,
+            transparent 77%);
+}
+
+/* Ambient blue glow */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background: radial-gradient(ellipse 52% 62% at 29% 42%,
+            rgba(5, 125, 200, 0.27),
+            transparent 86%);
+}
+
+.glow {
+    text-shadow: 0 0 34px rgba(41, 182, 246, .28);
+}
+
+.shell {
+    background: linear-gradient(145deg,
+            rgba(18, 24, 38, .72),
+            rgba(6, 16, 30, .8));
+    border: 1px solid var(--line);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .25);
+}
+
+.dot {
+    box-shadow: 0 0 12px rgba(41, 182, 246, .8);
+}
+
+/* ==============================
+   HEADER & NAVIGATION
+   ============================== */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.logo img {
+    height: 85px;
+    width: auto;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--blue);
+}
+
+.navigation a.active {
+    color: var(--blue);
+}
+
+.github-button {
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 8px;
+    padding: 10px 20px;
+
+    font-size: 14px;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.github-button:hover {
+    background-color: var(--blue);
+    color: var(--bg);
+}
+
+/* ==============================
+   MOBILE NAVIGATION
+   ============================== */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 2;
+        margin-left: 16px;
+    }
+
+    .github-button {
+        order: 1;
+        margin-left: auto;
+    }
+
+    .navigation {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px 0;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .logo img {
+        height: 65px;
+    }
+}
