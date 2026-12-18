@@ -199,3 +199,40 @@ body::after {
         height: 65px;
     }
 }
+/* Portfolio V1 */
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.page{max-width:1200px;margin:auto;padding:0 32px}
+.eyebrow,.visual-label,.tags,.metric>span,footer,.navigation,.github-button{font-family:'JetBrains Mono',monospace}
+.eyebrow{font-size:11px;letter-spacing:.13em;color:var(--blue);font-weight:600;margin:0 0 12px}
+.accent{color:var(--blue)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;min-height:480px;padding:64px 0}
+.hero h1{font-size:clamp(42px,5.6vw,78px);line-height:1.04;letter-spacing:-.055em;font-weight:800;margin:0 0 24px}
+.hero h2{font-size:24px;font-weight:600;margin:0 0 12px}
+.hero p:not(.eyebrow),.about p:not(.eyebrow){color:var(--muted);max-width:560px;margin:0 0 24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.button{display:inline-flex;align-items:center;padding:11px 18px;border:1px solid var(--line);border-radius:7px;color:var(--text);text-decoration:none;font-size:14px;font-weight:600;background:#0b1728}
+.button:hover{border-color:var(--blue);color:var(--blue)}
+.button.primary{background:var(--blue);color:var(--bg);border-color:var(--blue)}
+.hero-visual{min-height:320px;display:flex;flex-direction:column;justify-content:space-between;padding:24px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#102b43,#081422 65%);overflow:hidden}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 0 10px #29b6f655)}
+.visual-label{font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.status-strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;background:#0b1626}
+.status-strip>div{padding:18px 22px;display:flex;flex-direction:column;gap:4px}
+.status-strip>div+div{border-left:1px solid var(--line)}
+.status-strip .eyebrow{margin:0}.status-strip strong{font-size:14px}
+.section{padding:58px 0 0}
+.section h2{font-size:clamp(28px,4vw,40px);font-weight:750;letter-spacing:-.04em;margin:0 0 24px}
+.cards{display:grid;gap:18px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:linear-gradient(145deg,#111e30,#0b1524);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card-body{padding:24px}.card h3{font-size:21px;font-weight:700;line-height:1.3;margin:10px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 16px}.card small{color:var(--muted);font-size:12px}
+.project-art{height:170px;padding:16px 22px;display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(ellipse at center,#153c53,#091727);color:var(--cyan)}
+.project-art span{font:10px 'JetBrains Mono',monospace;letter-spacing:.12em}.project-art svg{height:120px;width:100%;margin-top:8px}.court{color:var(--blue)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:10px;border:1px solid var(--line);padding:4px 8px;border-radius:4px;color:var(--muted)}
+.metric{padding:24px;display:flex;flex-direction:column;gap:8px}.metric>span{font-size:11px;color:var(--muted)}.metric strong{font-size:36px;color:var(--blue);line-height:1.2}
+.about{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:32px;padding-bottom:58px}.about-mark{display:grid;place-items:center;min-height:180px;border:1px solid var(--line);border-radius:12px;background:#0b1626}.about-mark img{width:150px;max-width:70%;height:auto}
+footer{border-top:1px solid var(--line);padding:24px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}footer a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:24px;min-height:auto;padding:48px 0}.hero-visual{min-height:200px}.hero-visual svg{max-height:200px}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.page{padding:0 18px}.hero h1{font-size:clamp(36px,9vw,54px)}.status-strip,.two,.three,.about{grid-template-columns:1fr}.status-strip>div+div{border-left:0;border-top:1px solid var(--line)}.section{padding-top:40px}.about{padding-bottom:40px}.github-button{padding:8px 12px}.hero-visual{padding:16px}.card-body{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
