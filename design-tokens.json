@@ -2,7 +2,10 @@
     "brand": {
         "name": "Running Coder",
         "version": "1.0.0",
-        "slogan": "Optimizing the Human Engine"
+        "initials": "RC",
+        "slogan": "Optimizing the Human Engine",
+        "tagline": "Run. Code. Measure. Repeat.",
+        "website": "https://runningcoder.dev"
     },
     "colors": {
         "primary": "#22D3EE",
@@ -10,7 +13,9 @@
         "success": "#22C55E",
         "warning": "#F97316",
         "danger": "#EF4444",
-        "purple": "#A855F7"
+        "purple": "#A855F7",
+        "yellow": "#EAB308",
+        "white": "#FFFFFF"
     },
     "themes": {
         "dark": {
@@ -30,9 +35,84 @@
             "border": "#E2E8F0"
         }
     },
+    "theme_roles": {
+        "dark": {
+            "accent_text": "#22D3EE",
+            "primary_button_text": "#06101E",
+            "success_text": "#4ADE80",
+            "warning_text": "#FB923C",
+            "danger_text": "#F87171"
+        },
+        "light": {
+            "accent_text": "#087B91",
+            "primary_button_text": "#06101E",
+            "success_text": "#166534",
+            "warning_text": "#C2410C",
+            "danger_text": "#B91C1C"
+        }
+    },
+    "sports": {
+        "running": "#22D3EE",
+        "trail_running": "#14B8A6",
+        "cycling": "#A855F7",
+        "indoor_cycling": "#A855F7",
+        "strength": "#EAB308",
+        "core": "#EAB308",
+        "mobility": "#22C55E",
+        "breathing": "#38BDF8",
+        "basketball": "#F97316",
+        "walking": "#84CC16",
+        "recovery": "#94A3B8",
+        "other": "#64748B"
+    },
+    "training": {
+        "recovery": "#94A3B8",
+        "easy": "#22C55E",
+        "endurance": "#22D3EE",
+        "marathon_pace": "#29B6F6",
+        "half_marathon_pace": "#A855F7",
+        "threshold": "#F97316",
+        "intervals": "#EF4444",
+        "strides": "#EAB308",
+        "rest": "#64748B"
+    },
+    "metrics": {
+        "pace": "#22D3EE",
+        "heart_rate": "#EF4444",
+        "power": "#A855F7",
+        "cadence": "#EAB308",
+        "elevation": "#22C55E",
+        "speed": "#29B6F6",
+        "fitness": "#38BDF8",
+        "fatigue": "#F97316",
+        "recovery": "#22C55E",
+        "training_load": "#A855F7"
+    },
+    "levels": {
+        "beginner": "#22C55E",
+        "intermediate": "#22D3EE",
+        "advanced": "#F97316",
+        "expert": "#A855F7"
+    },
     "typography": {
         "primary": "Inter",
         "monospace": "JetBrains Mono"
+    },
+    "font_sizes": {
+        "caption": 11,
+        "small": 13,
+        "body": 16,
+        "subtitle": 20,
+        "heading": 28,
+        "title": 36,
+        "display": 56
+    },
+    "font_weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700,
+        "extra_bold": 800
     },
     "radius": {
         "small": 8,
@@ -45,5 +125,54 @@
         "md": 16,
         "lg": 24,
         "xl": 32
+    },
+    "components": {
+        "button": {
+            "radius": 8,
+            "height": 48
+        },
+        "card": {
+            "radius": 16,
+            "padding": 24,
+            "border_width": 1
+        },
+        "input": {
+            "radius": 8,
+            "height": 48
+        },
+        "icon": {
+            "small": 16,
+            "medium": 24,
+            "large": 32
+        }
+    },
+    "formats": {
+        "instagram_post": {
+            "width": 1080,
+            "height": 1350,
+            "safe_margin": 64
+        },
+        "instagram_square": {
+            "width": 1080,
+            "height": 1080,
+            "safe_margin": 64
+        },
+        "instagram_story": {
+            "width": 1080,
+            "height": 1920
+        },
+        "linkedin_post": {
+            "width": 1200,
+            "height": 1200
+        },
+        "web_social_preview": {
+            "width": 1200,
+            "height": 630
+        },
+        "pdf": {
+            "size": "A4",
+            "margin_mm": 15,
+            "default_language": "en"
+        }
     }
 }

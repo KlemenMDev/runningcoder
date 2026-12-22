@@ -2,6 +2,9 @@
    Do not edit manually. */
 
 :root {
+
+    /* Theme */
+
     
     --bg: #06101E;
     --panel: #121826;
@@ -10,6 +13,14 @@
     --muted: #94A3B8;
     --line: #1B2B3F;
 
+    --accent-text: #22D3EE;
+    --primary-button-text: #06101E;
+    --success-text: #4ADE80;
+    --warning-text: #FB923C;
+    --danger-text: #F87171;
+
+
+    /* Brand colors */
 
     --primary: #22D3EE;
     --cyan: var(--primary);
@@ -20,22 +31,78 @@
     --orange: #F97316;
     --danger: #EF4444;
     --purple: #A855F7;
+    --yellow: #EAB308;
+
+    /* Typography */
 
     --font-main: 'Inter', sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
 
+    /* Radius */
+
     --radius-sm: 8px;
     --radius-md: 12px;
     --radius-lg: 16px;
+
+    /* Spacing */
 
     --space-xs: 4px;
     --space-sm: 8px;
     --space-md: 16px;
     --space-lg: 24px;
     --space-xl: 32px;
+
+    /* Sport colors */
+
+    --sport-running: #22D3EE;
+    --sport-trail-running: #14B8A6;
+    --sport-cycling: #A855F7;
+    --sport-indoor-cycling: #A855F7;
+    --sport-strength: #EAB308;
+    --sport-core: #EAB308;
+    --sport-mobility: #22C55E;
+    --sport-breathing: #38BDF8;
+    --sport-basketball: #F97316;
+    --sport-walking: #84CC16;
+    --sport-recovery: #94A3B8;
+    --sport-other: #64748B;
+
+    /* Training colors */
+
+    --training-recovery: #94A3B8;
+    --training-easy: #22C55E;
+    --training-endurance: #22D3EE;
+    --training-marathon-pace: #29B6F6;
+    --training-half-marathon-pace: #A855F7;
+    --training-threshold: #F97316;
+    --training-intervals: #EF4444;
+    --training-strides: #EAB308;
+    --training-rest: #64748B;
+
+    /* Performance metrics */
+
+    --metric-pace: #22D3EE;
+    --metric-heart-rate: #EF4444;
+    --metric-power: #A855F7;
+    --metric-cadence: #EAB308;
+    --metric-elevation: #22C55E;
+    --metric-speed: #29B6F6;
+    --metric-fitness: #38BDF8;
+    --metric-fatigue: #F97316;
+    --metric-recovery: #22C55E;
+    --metric-training-load: #A855F7;
+
+    /* Training levels */
+
+    --level-beginner: #22C55E;
+    --level-intermediate: #22D3EE;
+    --level-advanced: #F97316;
+    --level-expert: #A855F7;
+
 }
 
 [data-theme="light"] {
+
     
     --bg: #F8FAFC;
     --panel: #F1F5F9;
@@ -43,5 +110,12 @@
     --text: #06101E;
     --muted: #64748B;
     --line: #E2E8F0;
+
+    --accent-text: #087B91;
+    --primary-button-text: #06101E;
+    --success-text: #166534;
+    --warning-text: #C2410C;
+    --danger-text: #B91C1C;
+
 
 }
