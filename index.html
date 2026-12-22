@@ -1,33 +1,390 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Running Coder — running, code and data. Optimizing the Human Engine.">
-<title>Running Coder | Optimizing the Human Engine</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link rel="stylesheet" href="assets/css/style.css">
-<script src="assets/js/main.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Running Coder — running, code, training and performance data.">
+
+    <title>Running Coder | Optimizing the Human Engine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
 </head>
+
 <body>
-<div class="page">
-<header class="site-header">
-<a href="./" class="logo"><img src="logo.png" alt="Running Coder"></a>
-<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">☰</button>
-<nav class="navigation" id="main-nav" aria-label="Main navigation"><a href="./" class="active">Home</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="#about">About</a></nav>
-<a class="github-button" href="https://github.com/KlemenMDev">GitHub ↗</a>
-</header>
-<main>
-<section class="hero">
-<div class="hero-copy"><p class="eyebrow">// RUNNING + CODE + DATA</p><h1>Optimizing the<br><span class="glow accent">Human Engine.</span></h1><h2>I run. I ride. I code.</h2><p>Building better systems for training, performance and everyday life. One run, one commit and one experiment at a time.</p><div class="actions"><a class="button primary" href="#projects">Explore projects →</a><a class="button" href="#blog">Read the blog</a></div></div>
-<div class="hero-visual" aria-hidden="true"><div class="visual-label">// HUMAN ENGINE · V1</div><svg viewBox="0 0 480 260" fill="none"><path d="M0 220 L80 135 130 175 230 55 300 150 355 100 480 220" stroke="#29B6F6" stroke-width="2"/><path d="M0 245 L90 195 155 215 245 120 315 190 390 150 480 210" stroke="#22D3EE" opacity=".35"/><circle cx="230" cy="55" r="5" fill="#22D3EE"/></svg><div class="visual-label">RUN // CODE // MEASURE // REPEAT</div></div>
-</section>
-<section class="status-strip" aria-label="Current status"><div><span class="eyebrow">● TRAINING</span><strong>Barcelona marathon build</strong></div><div><span class="eyebrow">● CURRENT PROJECT</span><strong>Basketball Skills Lab</strong></div><div><span class="eyebrow">● WEBSITE</span><strong>Portfolio V1 · In progress</strong></div></section>
-<section class="section" id="projects"><p class="eyebrow">// 01 — PROJECTS</p><h2>Featured projects</h2><div class="cards two"><article class="card"><div class="project-art court"><span>01 / TRAINING TOOLS</span><svg viewBox="0 0 320 120" fill="none" stroke="currentColor"><rect x="30" y="10" width="260" height="100" rx="3"/><path d="M160 10V110 M30 35H80V85H30 M290 35H240V85H290"/><circle cx="160" cy="60" r="22"/><circle cx="80" cy="60" r="25"/><circle cx="240" cy="60" r="25"/></svg></div><div class="card-body"><span class="eyebrow">IN DEVELOPMENT</span><h3>Basketball Skills Lab</h3><p>A workout builder for structured skills practice, timed drills and training routines.</p><div class="tags"><span>Python</span><span>Flet</span></div></div></article><article class="card"><div class="project-art data-art"><span>02 / PERFORMANCE DATA</span><svg viewBox="0 0 320 120" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 100H310 M10 65H310 M10 30H310" opacity=".2"/><path d="M10 95 L50 75 90 83 130 50 170 65 210 30 250 42 310 15"/></svg></div><div class="card-body"><span class="eyebrow">IN DEVELOPMENT</span><h3>Training Hub</h3><p>A personal workspace for tracking training, exploring performance data and building consistent habits.</p><div class="tags"><span>Training</span><span>Data</span></div></div></article></div></section>
-<section class="section" id="training"><p class="eyebrow">// 02 — PERFORMANCE</p><h2>Training &amp; code</h2><div class="cards three"><article class="card metric"><span>MARATHON PB</span><strong>3:18</strong><small>Berlin · rounded</small></article><article class="card metric"><span>HALF MARATHON PB</span><strong>1:26:47</strong><small>Ljubljana</small></article><article class="card metric"><span>CURRENT BUILD</span><strong>V1</strong><small>Running Coder portfolio</small></article></div></section>
-<section class="section" id="blog"><p class="eyebrow">// 03 — BUILD IN PUBLIC</p><h2>From the log</h2><div class="cards three"><article class="card card-body"><span class="eyebrow">RUNNING.LOG</span><h3>The road to Barcelona</h3><p>Training notes and lessons from the marathon build.</p><small>Planned article</small></article><article class="card card-body"><span class="eyebrow">CODE.LOG</span><h3>Building my first training app</h3><p>Learning Python and Flet through a real project.</p><small>Planned article</small></article><article class="card card-body"><span class="eyebrow">DATA.RUN</span><h3>Measuring progress</h3><p>Exploring the relationship between training and performance.</p><small>Planned article</small></article></div></section>
-<section class="section about" id="about"><div><p class="eyebrow">// 04 — ABOUT</p><h2>Hi, I'm Klemen.</h2><p>A runner, cyclist and aspiring developer from Slovenia. Running Coder is where I document the process of improving as an athlete and building useful software along the way.</p><a class="button" href="https://github.com/KlemenMDev">Find me on GitHub ↗</a></div><div class="about-mark"><img src="logo.png" alt="Running Coder"></div></section>
-</main><footer><span>© 2026 RUNNINGCODER.DEV</span><span>RUN // CODE // MEASURE // REPEAT</span><a href="https://www.instagram.com/running.coder/">Instagram ↗</a></footer>
-</div></body></html>
+
+    <div class="page">
+
+        <!-- HEADER -->
+
+        <header class="site-header">
+
+            <a href="./" class="logo">
+                <img src="logo.png" alt="Running Coder">
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                ☰
+            </button>
+
+            <nav class="navigation" id="main-nav" aria-label="Main navigation">
+
+                <a href="./" class="active">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#training">Training</a>
+                <a href="#blog">Blog</a>
+                <a href="about/">About</a>
+
+            </nav>
+
+            <a class="github-button" href="https://github.com/KlemenMDev">
+                GitHub
+            </a>
+
+        </header>
+
+        <main>
+
+            <!-- HERO -->
+
+            <section class="hero">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+                        // RUNNING + CODE + DATA
+                    </p>
+
+                    <h1>
+                        Optimizing the<br>
+                        <span class="glow accent">
+                            Human Engine.
+                        </span>
+                    </h1>
+
+                    <h2>I run. I ride. I code.</h2>
+
+                    <p>
+                        Building better tools for endurance training,
+                        exploring performance data and documenting
+                        the journey one step at a time.
+                    </p>
+
+                    <div class="actions">
+
+                        <a class="button primary" href="#projects">
+                            Explore Projects
+                        </a>
+
+                        <a class="button" href="#blog">
+                            Road to Barcelona
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <figure class="hero-photo">
+
+                    <img src="assets/images/hero-athens.webp" alt="Running Coder at the Athens Marathon"
+                        fetchpriority="high">
+
+                    <figcaption class="hero-caption">
+
+                        <span>ATHENS MARATHON • 2026</span>
+
+                        <strong>
+                            The journey continues.
+                        </strong>
+
+                    </figcaption>
+
+                </figure>
+
+            </section>
+
+            <!-- STATUS -->
+
+            <section class="status-strip" aria-label="Current status">
+
+                <div>
+                    <span class="eyebrow">● TRAINING</span>
+                    <strong>Road to Barcelona</strong>
+                </div>
+
+                <div>
+                    <span class="eyebrow">● CURRENT PROJECT</span>
+                    <strong><a href="training-hub.html">Training Hub →</a></strong>
+                </div>
+
+                <div>
+                    <span class="eyebrow">● DEVELOPMENT</span>
+                    <strong>Building in public</strong>
+                </div>
+
+            </section>
+
+            <!-- PROJECTS -->
+
+            <section class="section" id="projects">
+
+                <p class="eyebrow">// PROJECTS</p>
+
+                <h2>Built for better performance.</h2>
+
+                <div class="cards two">
+
+                    <article class="card">
+
+                        <div class="card-body">
+
+                            <p class="eyebrow">
+                            <div class="card-body">
+
+                                <p class="eyebrow">
+                                    IN DEVELOPMENT
+                                </p>
+
+                                <h3>Training Hub</h3>
+
+                                <p>
+                                    One place for your running, cycling,
+                                    strength training and performance data.
+                                </p>
+
+                                <div class="tags">
+                                    <span>Training</span>
+                                    <span>Analytics</span>
+                                    <span>Python</span>
+                                </div>
+
+                                <a href="training-hub.html" class="project-link">
+                                    Explore Training Hub →
+                                </a>
+
+                            </div>
+                            <p>
+                                One place for your running, cycling,
+                                strength training and performance data.
+                            </p>
+
+                            <div class="tags">
+                                <span>Training</span>
+                                <span>Analytics</span>
+                                <span>Python</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <div class="card-body">
+
+                            <p class="eyebrow">
+                                COMING SOON
+                            </p>
+                            <div class="card-body">
+
+                                <p class="eyebrow">
+                                    COMING SOON
+                                </p>
+
+                                <h3>Running Coder Academy</h3>
+
+                                <p>
+                                    Structured workouts, training plans
+                                    and practical tools for endurance athletes.
+                                </p>
+
+                                <div class="tags">
+                                    <span>Running</span>
+                                    <span>Cycling</span>
+                                    <span>Training Plans</span>
+                                </div>
+
+                                <a href="academy/" class="project-link">
+                                    Explore Academy →
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- PERFORMANCE -->
+
+            <section class="section" id="training">
+
+                <p class="eyebrow">// PERFORMANCE</p>
+
+                <h2>The numbers behind the journey.</h2>
+
+                <div class="cards three">
+
+                    <article class="card metric">
+
+                        <span>MARATHON PB</span>
+                        <strong>3:18</strong>
+                        <small>Berlin · rounded</small>
+
+                    </article>
+
+                    <article class="card metric">
+
+                        <span>HALF MARATHON PB</span>
+                        <strong>1:26:47</strong>
+                        <small>Ljubljana</small>
+
+                    </article>
+
+                    <article class="card metric">
+
+                        <span>NEXT CHALLENGE</span>
+                        <strong>2027</strong>
+                        <small>Barcelona</small>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- BLOG -->
+
+            <section class="section" id="blog">
+
+                <p class="eyebrow">// BUILD IN PUBLIC</p>
+
+                <h2>From the log.</h2>
+
+                <div class="cards three">
+
+                    <article class="card card-body">
+
+                        <span class="eyebrow">
+                            RUNNING.LOG
+                        </span>
+
+                        <h3>Road to Barcelona</h3>
+
+                        <p>
+                            Training notes, workouts and lessons
+                            from the marathon build.
+                        </p>
+
+                        <small>Coming soon</small>
+
+                    </article>
+
+                    <article class="card card-body">
+
+                        <span class="eyebrow">
+                            CODE.LOG
+                        </span>
+
+                        <h3>Building Training Hub</h3>
+
+                        <p>
+                            Building my own training platform
+                            and learning through real projects.
+                        </p>
+
+                        <small>Coming soon</small>
+
+                    </article>
+
+                    <article class="card card-body">
+
+                        <span class="eyebrow">
+                            DATA.RUN
+                        </span>
+
+                        <h3>Measuring progress</h3>
+
+                        <p>
+                            Exploring the relationship between
+                            training data and performance.
+                        </p>
+
+                        <small>Coming soon</small>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- ABOUT -->
+
+            <section class="section about" id="about">
+
+                <div>
+
+                    <p class="eyebrow">// ABOUT</p>
+
+                    <h2>Hi, I'm Klemen.</h2>
+
+                    <p>
+                        A runner, cyclist and aspiring developer
+                        from Slovenia.
+                    </p>
+
+                    <p>
+                        Running Coder is where I document the process
+                        of improving as an athlete and building useful
+                        software along the way.
+                    </p>
+
+                    <a class="button" href="https://www.instagram.com/running.coder/">
+
+                        Follow the journey
+
+                    </a>
+
+                </div>
+
+                <div class="about-mark">
+
+                    <img src="logo.png" alt="Running Coder">
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <span>© 2027 RUNNINGCODER.DEV</span>
+
+            <span>RUN // CODE // MEASURE // REPEAT</span>
+
+            <a href="https://www.instagram.com/running.coder/">
+                Instagram
+            </a>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

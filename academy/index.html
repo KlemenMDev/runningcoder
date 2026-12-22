@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Running Coder Academy. Explore running plans, cycling workouts, strength training and mobility resources for endurance athletes.">
+
+    <title>Academy | Running Coder</title>
+
+    <link rel="icon" href="../logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/academy.css">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <nav class="navigation container">
+
+            <a href="../index.html" class="brand">
+                <img src="../logo.png" alt="Running Coder">
+                <span>RUNNING CODER</span>
+            </a>
+
+            <a href="../index.html" class="back-link">
+                ← Back to home
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <!-- HERO -->
+
+        <section class="hero academy-hero">
+
+            <span class="eyebrow">// RUNNING CODER ACADEMY</span>
+
+            <h1>
+                Train smarter.<br>
+                <span>Build your potential.</span>
+            </h1>
+
+            <p class="hero-description">
+                Structured training plans, individual workouts
+                and practical resources for every stage of your
+                endurance journey.
+            </p>
+
+            <div class="actions">
+
+                <a href="#library" class="button button-primary">
+                    Explore Training Library
+                </a>
+
+                <a href="../training-hub.html" class="button button-secondary">
+                    Training Hub →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED RESOURCES -->
+
+        <section class="section featured-section">
+
+            <span class="eyebrow">// START HERE</span>
+
+            <h2>Featured Training Plans</h2>
+
+            <div class="featured-grid">
+
+                <article class="featured-card">
+
+                    <div class="featured-top">
+                        <span class="level beginner">
+                            BEGINNER
+                        </span>
+
+                        <span class="free-label">
+                            FREE PLAN
+                        </span>
+                    </div>
+
+                    <span class="featured-category">
+                        RUNNING / BEGINNER
+                    </span>
+
+                    <h3>Start Running</h3>
+
+                    <p class="featured-subtitle">
+                        8 Weeks to Your First 5K
+                    </p>
+
+                    <p>
+                        A progressive run-walk program designed
+                        for people starting their running journey.
+                    </p>
+
+                    <div class="plan-metrics">
+
+                        <div>
+                            <strong>8</strong>
+                            <span>WEEKS</span>
+                        </div>
+
+                        <div>
+                            <strong>3</strong>
+                            <span>SESSIONS / WEEK</span>
+                        </div>
+
+                        <div>
+                            <strong>PDF</strong>
+                            <span>FORMAT</span>
+                        </div>
+
+                    </div>
+
+                    <details class="plan-preview">
+
+                        <summary>Plan overview</summary>
+
+                        <p>
+                            Gradual progression from walking and
+                            short running intervals towards
+                            completing a first 5K.
+                            Progression depends on individual readiness.
+                        </p>
+
+                    </details>
+
+                    <span class="coming-soon">
+                        Coming soon
+                    </span>
+
+                </article>
+
+                <article class="featured-card">
+
+                    <div class="featured-top">
+
+                        <span class="level intermediate">
+                            INTERMEDIATE
+                        </span>
+
+                        <span class="free-label">
+                            FREE PLAN
+                        </span>
+
+                    </div>
+
+                    <span class="featured-category">
+                        RUNNING / BASE BUILDING
+                    </span>
+
+                    <h3>Aerobic Base Builder</h3>
+
+                    <p class="featured-subtitle">
+                        6-Week Foundation Program
+                    </p>
+
+                    <p>
+                        Develop aerobic endurance, consistency
+                        and a stronger foundation for future
+                        race-specific training.
+                    </p>
+
+                    <div class="plan-metrics">
+
+                        <div>
+                            <strong>6</strong>
+                            <span>WEEKS</span>
+                        </div>
+
+                        <div>
+                            <strong>Base</strong>
+                            <span>FOCUS</span>
+                        </div>
+
+                        <div>
+                            <strong>PDF</strong>
+                            <span>FORMAT</span>
+                        </div>
+
+                    </div>
+
+                    <details class="plan-preview">
+
+                        <summary>Plan overview</summary>
+
+                        <p>
+                            A structured aerobic training block
+                            combining easy running, long runs,
+                            strides and recovery for runners with
+                            an established running routine.
+                        </p>
+
+                    </details>
+
+                    <span class="coming-soon">
+                        Coming soon
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TRAINING LIBRARY -->
+
+        <section class="section" id="library">
+
+            <span class="eyebrow">// TRAINING LIBRARY</span>
+
+            <h2>Find your next training block.</h2>
+
+            <p class="section-description">
+                Browse resources by sport, experience and training goal.
+            </p>
+
+            <!-- FILTERS -->
+
+            <div class="filter-panel">
+
+                <div class="filter-field">
+
+                    <label for="sport-filter">SPORT</label>
+
+                    <select id="sport-filter">
+
+                        <option value="all">All sports</option>
+                        <option value="running">Running</option>
+                        <option value="cycling">Cycling</option>
+                        <option value="strength">Strength &amp; Core</option>
+                        <option value="mobility">Mobility</option>
+
+                    </select>
+
+                </div>
+
+                <div class="filter-field">
+
+                    <label for="level-filter">EXPERIENCE</label>
+
+                    <select id="level-filter">
+
+                        <option value="all">All levels</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+
+                    </select>
+
+                </div>
+
+                <div class="filter-field">
+
+                    <label for="goal-filter">TRAINING GOAL</label>
+
+                    <select id="goal-filter">
+
+                        <option value="all">All goals</option>
+                        <option value="beginner">Start Running</option>
+                        <option value="base">Base Building</option>
+                        <option value="5k">5K</option>
+                        <option value="10k">10K</option>
+                        <option value="half">Half Marathon</option>
+                        <option value="marathon">Marathon</option>
+                        <option value="endurance">Endurance</option>
+                        <option value="strength">Strength</option>
+                        <option value="recovery">Recovery</option>
+
+                    </select>
+
+                </div>
+
+                <button type="button" id="reset-filters" class="button button-secondary">
+                    Reset Filters
+                </button>
+
+            </div>
+
+            <p id="results-count" class="results-count" aria-live="polite">
+            </p>
+
+            <!-- LIBRARY CARDS -->
+
+            <div class="card-grid" id="library-grid">
+
+                <article class="card resource-card" data-sport="running" data-level="beginner" data-goal="beginner 5k">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>Start Running</h3>
+
+                    <p>8 weeks to your first 5K.</p>
+
+                    <span class="level beginner">Beginner</span>
+
+                    <div class="resource-footer">
+                        <span>8 weeks</span>
+                        <span>Coming soon</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="intermediate"
+                    data-goal="base endurance">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>Aerobic Base Builder</h3>
+
+                    <p>Build a stronger aerobic foundation.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>6 weeks</span>
+                        <span>Coming soon</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="advanced" data-goal="base">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>Single Threshold Base</h3>
+
+                    <p>Norwegian-inspired aerobic and threshold development.</p>
+
+                    <span class="level advanced">Advanced</span>
+
+                    <div class="resource-footer">
+                        <span>Training plan</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="5k">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>5K Performance</h3>
+
+                    <p>Structured preparation for a faster 5K.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>Training plan</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="10k">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>10K Performance</h3>
+
+                    <p>Develop endurance, speed and race-specific fitness.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>Training plan</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="beginner" data-goal="half">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>First Half Marathon</h3>
+
+                    <p>Prepare for your first 21.1 km race.</p>
+
+                    <span class="level beginner">First-time racer</span>
+
+                    <div class="resource-footer">
+                        <span>Training plan</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="marathon">
+
+                    <span class="resource-category">RUNNING</span>
+
+                    <h3>Marathon Preparation</h3>
+
+                    <p>Build endurance for the marathon distance.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>Training plan</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="cycling" data-level="intermediate"
+                    data-goal="base endurance">
+
+                    <span class="resource-category">CYCLING</span>
+
+                    <h3>RC01 Aerobic Progression</h3>
+
+                    <p>Structured indoor aerobic cycling sessions.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>ZWO workout</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="cycling" data-level="beginner" data-goal="recovery">
+
+                    <span class="resource-category">CYCLING</span>
+
+                    <h3>Recovery Ride</h3>
+
+                    <p>Easy indoor cycling for recovery days.</p>
+
+                    <span class="level beginner">Beginner</span>
+
+                    <div class="resource-footer">
+                        <span>ZWO workout</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="strength" data-level="beginner" data-goal="strength">
+
+                    <span class="resource-category">STRENGTH</span>
+
+                    <h3>Runner's Strength Foundation</h3>
+
+                    <p>Build general strength and movement control.</p>
+
+                    <span class="level beginner">Beginner</span>
+
+                    <div class="resource-footer">
+                        <span>Exercise guide</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="strength" data-level="intermediate"
+                    data-goal="strength">
+
+                    <span class="resource-category">CORE</span>
+
+                    <h3>Core Stability</h3>
+
+                    <p>Trunk stability and controlled movement.</p>
+
+                    <span class="level intermediate">Intermediate</span>
+
+                    <div class="resource-footer">
+                        <span>Workout</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+                <article class="card resource-card" data-sport="mobility" data-level="beginner intermediate advanced"
+                    data-goal="recovery">
+
+                    <span class="resource-category">MOBILITY</span>
+
+                    <h3>Daily Mobility Routine</h3>
+
+                    <p>Practical mobility exercises for endurance athletes.</p>
+
+                    <span class="level beginner">All levels</span>
+
+                    <div class="resource-footer">
+                        <span>Exercise guide</span>
+                        <span>Planned</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div id="empty-state" class="empty-state" hidden>
+
+                <h3>No matching resources</h3>
+
+                <p>Try selecting a different sport or training goal.</p>
+
+            </div>
+
+        </section>
+
+        <!-- FILE FORMATS -->
+
+        <section class="section">
+
+            <span class="eyebrow">// RESOURCE FORMATS</span>
+
+            <h2>Built for your training routine.</h2>
+
+            <div class="card-grid">
+
+                <article class="card">
+
+                    <span class="card-icon">▤</span>
+
+                    <h3>Training PDFs</h3>
+
+                    <p>
+                        Structured plans with weekly schedules
+                        and individual session descriptions.
+                    </p>
+
+                    <span class="planned">Light &amp; Dark editions planned</span>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="card-icon">⇩</span>
+
+                    <h3>Structured Workouts</h3>
+
+                    <p>
+                        Downloadable workout files for
+                        compatible training platforms.
+                    </p>
+
+                    <span class="planned">ZWO files planned</span>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="card-icon">⇄</span>
+
+                    <h3>Training Hub</h3>
+
+                    <p>
+                        Future integration with the Running
+                        Coder Training Hub application.
+                    </p>
+
+                    <a href="../training-hub.html" class="academy-link">
+                        Explore Training Hub →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="cta">
+
+            <span class="eyebrow">// THE JOURNEY CONTINUES</span>
+
+            <h2>Build your engine.</h2>
+
+            <p>
+                Follow Running Coder for new training resources,
+                development updates and the Road to Barcelona.
+            </p>
+
+            <div class="actions">
+
+                <a href="https://www.instagram.com/running.coder/" class="button button-primary" target="_blank"
+                    rel="noopener noreferrer">
+                    Follow on Instagram
+                </a>
+
+                <a href="https://www.threads.net/@running.coder" class="button button-secondary" target="_blank"
+                    rel="noopener noreferrer">
+                    Follow on Threads
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-inner">
+            <span>© 2027 Running Coder</span>
+            <span>RUN // CODE // MEASURE // REPEAT</span>
+        </div>
+
+    </footer>
+
+    <!-- FILTER LOGIC -->
+
+    <script>
+
+        const sportFilter = document.getElementById("sport-filter");
+        const levelFilter = document.getElementById("level-filter");
+        const goalFilter = document.getElementById("goal-filter");
+
+        const cards = document.querySelectorAll(".resource-card");
+
+        const resultsCount = document.getElementById("results-count");
+        const emptyState = document.getElementById("empty-state");
+
+        function matches(value, tags) {
+
+            return value === "all" ||
+                tags.split(" ").includes(value);
+
+        }
+
+        function filterResources() {
+
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+
+                const sportMatch = matches(
+                    sportFilter.value,
+                    card.dataset.sport
+                );
+
+                const levelMatch = matches(
+                    levelFilter.value,
+                    card.dataset.level
+                );
+
+                const goalMatch = matches(
+                    goalFilter.value,
+                    card.dataset.goal
+                );
+
+                const visible =
+                    sportMatch && levelMatch && goalMatch;
+
+                card.hidden = !visible;
+
+                if (visible) {
+                    visibleCount++;
+                }
+
+            });
+
+            resultsCount.textContent =
+                `Showing ${visibleCount} of ${cards.length} resources`;
+
+            emptyState.hidden = visibleCount !== 0;
+
+        }
+
+        sportFilter.addEventListener("change", filterResources);
+        levelFilter.addEventListener("change", filterResources);
+        goalFilter.addEventListener("change", filterResources);
+
+        document.getElementById("reset-filters")
+            .addEventListener("click", () => {
+
+                sportFilter.value = "all";
+                levelFilter.value = "all";
+                goalFilter.value = "all";
+
+                filterResources();
+
+            });
+
+        filterResources();
+
+    </script>
+
+</body>
+
+</html>

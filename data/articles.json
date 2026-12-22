@@ -1,0 +1,132 @@
+[
+    {
+        "id": "road-to-barcelona-002",
+        "title": "Road to Barcelona 002 — Keep the Easy Days Easy",
+        "category": "Road to Barcelona",
+        "date": "2026-12-22",
+        "readTime": "2 min read",
+        "image": "../assets/images/hero-athens.webp",
+        "imageAlt": "Running the Athens Marathon in 2026",
+        "excerpt": "A controlled 12 km easy run during the opening week of my Barcelona half marathon and marathon preparation.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "The Road to Barcelona continues. The focus today was simple: keep the easy days easy and prepare for the harder sessions ahead."
+            },
+            {
+                "type": "heading",
+                "text": "Session Data"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Distance: 12.02 km",
+                    "Duration: 1:08:46",
+                    "Average pace: 5:43/km",
+                    "Average heart rate: 122 bpm",
+                    "Average power: 191 W",
+                    "Average cadence: 173 spm"
+                ]
+            },
+            {
+                "type": "heading",
+                "text": "The Bigger Picture"
+            },
+            {
+                "type": "paragraph",
+                "text": "My goal is not to make every training session faster. I'm aiming for consistency, controlled easy days and enough recovery to execute the important threshold and marathon-specific workouts."
+            },
+            {
+                "type": "paragraph",
+                "text": "This is the beginning of a new training block, with Barcelona as the destination."
+            }
+        ]
+    },
+    {
+        "id": "building-training-hub",
+        "title": "Building My Own Training Hub",
+        "category": "Development Log",
+        "date": "2026-12-22",
+        "readTime": "2 min read",
+        "image": "../assets/images/training-hub/dashboard.png",
+        "imageAlt": "Training Hub development dashboard",
+        "excerpt": "Bringing my running, cycling, strength and mobility activities together in one application.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "My training data has always been distributed across multiple platforms. Running Coder Training Hub is my attempt to bring everything together into one practical application."
+            },
+            {
+                "type": "heading",
+                "text": "The Current Prototype"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Unified activity log",
+                    "Training calendar",
+                    "Activity editing",
+                    "Weekly, monthly and yearly summaries",
+                    "Performance metrics and period comparisons"
+                ]
+            },
+            {
+                "type": "heading",
+                "text": "The Technology"
+            },
+            {
+                "type": "paragraph",
+                "text": "The application is built using Python, Flet and SQLite. Working with external APIs allows me to practice data integration while developing something I can use in my daily training."
+            },
+            {
+                "type": "heading",
+                "text": "What's Next?"
+            },
+            {
+                "type": "paragraph",
+                "text": "The next stages include more advanced analytics, mobile testing, additional integrations and detailed strength training features."
+            }
+        ]
+    },
+    {
+        "id": "introducing-running-coder-academy",
+        "title": "Introducing Running Coder Academy",
+        "category": "Development Log",
+        "date": "2026-12-22",
+        "readTime": "2 min read",
+        "image": null,
+        "excerpt": "A new library of training plans, structured workouts and educational resources for endurance athletes.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "Running Coder Academy is a new project designed to organize practical training resources for runners, cyclists and endurance athletes."
+            },
+            {
+                "type": "heading",
+                "text": "Planned Resources"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Beginner running programs",
+                    "Aerobic base training plans",
+                    "Race-specific preparation",
+                    "Indoor cycling workouts",
+                    "Strength, core and mobility routines"
+                ]
+            },
+            {
+                "type": "heading",
+                "text": "Starting With the Basics"
+            },
+            {
+                "type": "paragraph",
+                "text": "The first planned releases are an eight-week beginner running program and a six-week aerobic base builder."
+            },
+            {
+                "type": "paragraph",
+                "text": "Both resources are planned as free PDF downloads. Future development will include structured workout files and integration with Training Hub."
+            }
+        ]
+    }
+]

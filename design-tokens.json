@@ -1,0 +1,49 @@
+{
+    "brand": {
+        "name": "Running Coder",
+        "version": "1.0.0",
+        "slogan": "Optimizing the Human Engine"
+    },
+    "colors": {
+        "primary": "#22D3EE",
+        "secondary": "#29B6F6",
+        "success": "#22C55E",
+        "warning": "#F97316",
+        "danger": "#EF4444",
+        "purple": "#A855F7"
+    },
+    "themes": {
+        "dark": {
+            "background": "#06101E",
+            "panel": "#121826",
+            "card": "#182235",
+            "text": "#F8FAFC",
+            "muted": "#94A3B8",
+            "border": "#1B2B3F"
+        },
+        "light": {
+            "background": "#F8FAFC",
+            "panel": "#F1F5F9",
+            "card": "#FFFFFF",
+            "text": "#06101E",
+            "muted": "#64748B",
+            "border": "#E2E8F0"
+        }
+    },
+    "typography": {
+        "primary": "Inter",
+        "monospace": "JetBrains Mono"
+    },
+    "radius": {
+        "small": 8,
+        "medium": 12,
+        "large": 16
+    },
+    "spacing": {
+        "xs": 4,
+        "sm": 8,
+        "md": 16,
+        "lg": 24,
+        "xl": 32
+    }
+}

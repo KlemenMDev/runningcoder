@@ -1,0 +1,278 @@
+@import url("./training-hub.css");
+
+/* PROFILE HERO */
+
+.profile-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.profile-hero>* {
+    min-width: 0;
+}
+
+.profile-role {
+    font-size: clamp(20px, 2.3vw, 26px);
+    letter-spacing: -0.5px;
+    margin-top: 24px;
+}
+
+.location {
+    margin-top: 16px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    position: relative;
+    height: 490px;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--line);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+    filter: brightness(0.92);
+}
+
+.profile-photo figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 60px 24px 24px;
+
+    background: linear-gradient(transparent,
+            rgba(6, 16, 30, 0.95));
+}
+
+.profile-photo figcaption span {
+    display: block;
+    color: var(--primary);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.profile-photo figcaption strong {
+    font-size: 19px;
+}
+
+/* PERSONAL STORY */
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.story-grid .card p:last-child {
+    margin-bottom: 0;
+}
+
+/* SKILL TAGS */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.skill-tags span {
+    color: var(--muted);
+    background-color: var(--bg);
+    border: 1px solid var(--line);
+    padding: 5px 10px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 11px;
+}
+
+/* PORTFOLIO PROJECTS */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.portfolio-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.project-image {
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+    object-position: top left;
+    border-bottom: 1px solid var(--line);
+}
+
+.project-visual {
+    height: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: radial-gradient(ellipse at center,
+            rgba(34, 211, 238, 0.13),
+            var(--bg) 75%);
+    border-bottom: 1px solid var(--line);
+}
+
+.visual-code {
+    color: var(--primary);
+    font-family: var(--font-mono);
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.visual-label {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.basketball-visual .visual-code {
+    color: var(--orange);
+}
+
+.basketball-visual {
+    background: radial-gradient(ellipse at center,
+            rgba(249, 115, 22, 0.12),
+            var(--bg) 75%);
+}
+
+.portfolio-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.portfolio-card-body h3 {
+    margin-top: 12px;
+    font-size: 22px;
+}
+
+.portfolio-card-body p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.project-link {
+    display: inline-flex;
+    margin-top: auto;
+    padding-top: 22px;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    color: var(--text);
+}
+
+/* ATHLETE STATISTICS */
+
+.athlete-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.athlete-stat>span {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.athlete-stat strong {
+    display: block;
+    color: var(--primary);
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+.athlete-stat p {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .profile-hero {
+        gap: 30px;
+    }
+
+    .profile-photo {
+        height: 400px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .profile-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-photo {
+        height: 380px;
+    }
+
+    .story-grid,
+    .portfolio-grid,
+    .athlete-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image,
+    .project-visual {
+        height: 220px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portfolio-card {
+        transition: none;
+    }
+
+}
