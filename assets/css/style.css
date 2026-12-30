@@ -647,3 +647,28 @@ footer a {
 .project-link:hover {
     color: var(--text);
 }
+/* Home page */
+.feature { display: flex; flex-direction: column; min-width: 0; align-items: flex-start; }
+.feature .project-link { margin-top: auto; padding-top: 20px; color: var(--primary); }
+.feature .tags { margin-bottom: 0; }
+.feature:hover .project-link, .status-strip a:hover { color: var(--text); text-decoration: underline; }
+.hero-photo img { object-position: 50% 14%; }
+@media (max-width: 850px) {
+    .hero-photo { height: clamp(320px, 70vw, 460px); }
+    .three > :last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 768px) {
+    .site-header { padding: 10px 0; }
+    .navigation { flex-basis: 100%; gap: 0; }
+    .navigation a { width: 100%; padding: 11px; text-align: center; }
+    .menu-toggle { min-width: 44px; min-height: 44px; }
+    .hero { padding: 32px 0; }
+}
+@media (max-width: 600px) {
+    .hero h1 { font-size: clamp(30px, 10.1vw, 54px); }
+    .hero h2 { font-size: 21px; }
+    .hero p:not(.eyebrow) { font-size: 16px; }
+    .actions { margin-top: 20px; gap: 10px; }
+    .actions .button { flex: 1 1 132px; padding: 12px 6px; font-size: 13px; }
+    .status-strip > div { padding: 14px 18px; }
+}
