@@ -4,409 +4,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#06101E">
     <meta name="description"
-        content="Running Coder — running, code and data. A new home for training tools, workouts and the road to Barcelona. Planned launch: January 2027.">
-    <meta property="og:title" content="Running Coder | Optimizing the Human Engine">
-    <meta property="og:description" content="Running. Coding. Data. A new chapter begins in January 2027.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://runningcoder.dev/">
+        content="Follow Klemen’s training for Barcelona, explore Training Hub and Basketball Skills Lab, and discover free training resources.">
+    <title>Running Coder | Optimizing the Human Engine</title>
+    <!-- SEO -->
     <link rel="canonical" href="https://runningcoder.dev/">
-    <title>Running Coder | A New Chapter</title>
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Klemen Magajne">
+    <meta name="theme-color" content="#081321">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Running Coder">
+    <meta property="og:title" content="Running Coder | Optimizing the Human Engine">
+    <meta property="og:description"
+        content="Endurance. Software. Data. Human Performance. Explore free training guides, workouts and the Road to Barcelona.">
+    <meta property="og:url" content="https://runningcoder.dev/">
+    <meta property="og:image" content="https://runningcoder.dev/assets/images/social-preview.png">
+
+    <!-- X / Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Running Coder | Optimizing the Human Engine">
+    <meta name="twitter:description" content="Endurance. Software. Data. Human Performance.">
+    <meta name="twitter:image" content="https://runningcoder.dev/assets/images/social-preview.png">
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/status.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/status.js" defer></script>
     <style>
-        :root {
-            color-scheme: dark;
-            --bg: #06101e;
-            --surface: #101c2c;
-            --line: #23354b;
-            --cyan: #22d3ee;
-            --text: #f1f5f9;
-            --muted: #a3b2c5;
-            --mono: 'JetBrains Mono', monospace;
-            --sans: Inter, system-ui, sans-serif
+        .support-section {
+            padding: clamp(24px, 4vw, 40px);
+            margin: 0 0 48px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, var(--panel), var(--bg));
         }
 
-        * {
-            box-sizing: border-box
-        }
-
-        html {
-            scroll-behavior: smooth
-        }
-
-        body {
-            margin: 0;
-            color: var(--text);
-            font-family: var(--sans);
-            background: radial-gradient(ellipse at 82% 15%, #1033468c, transparent 40%), linear-gradient(180deg, var(--bg), #081321)
-        }
-
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            background-image: linear-gradient(#22d3ee08 1px, transparent 1px), linear-gradient(90deg, #22d3ee08 1px, transparent 1px);
-            background-size: 44px 44px;
-            z-index: -1
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none
-        }
-
-        a:focus-visible {
-            outline: 2px solid var(--cyan);
-            outline-offset: 5px
-        }
-
-        .page {
-            max-width: 1160px;
-            margin: auto;
-            padding: 0 32px
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-            padding: 24px 0;
-            border-bottom: 1px solid var(--line)
-        }
-
-        .logo {
-            display: block;
-            width: auto;
-            height: 64px;
-            object-fit: contain;
-            max-width: 180px
-        }
-
-        .mono,
-        .status,
-        .eyebrow,
-        .date,
-        .footer {
-            font-family: var(--mono)
-        }
-
-        .status {
-            display: flex;
-            align-items: center;
-            gap: 9px;
-            color: var(--cyan);
-            font-size: .75rem;
-            letter-spacing: .08em;
-            text-transform: uppercase
-        }
-
-        .status::before {
-            content: "";
-            width: 7px;
-            height: 7px;
-            flex-shrink: 0;
-            border-radius: 50%;
-            background: var(--cyan);
-            box-shadow: 0 0 12px #22d3ee90
-        }
-
-        .hero {
-            display: grid;
-            grid-template-columns: 1.35fr .65fr;
-            gap: 56px;
-            align-items: center;
-            padding: 80px 0 70px
-        }
-
-        .eyebrow {
-            font-size: .78rem;
-            letter-spacing: .10em;
-            color: var(--cyan);
-            margin: 0 0 18px;
-            font-weight: 600
-        }
-
-        h1 {
-            font-size: clamp(3rem, 6.6vw, 5.25rem);
-            line-height: 1.02;
-            letter-spacing: -.065em;
-            font-weight: 800;
-            margin: 0 0 22px
-        }
-
-        .accent {
-            color: var(--cyan)
-        }
-
-        .lead {
-            font-size: clamp(1.05rem, 2vw, 1.3rem);
-            line-height: 1.6;
-            font-weight: 600;
-            margin: 0 0 12px
-        }
-
-        .description {
-            font-size: 1rem;
-            line-height: 1.75;
+        .support-description {
+            max-width: 700px;
             color: var(--muted);
-            max-width: 560px;
-            margin: 0
+            line-height: 1.8;
         }
 
-        .actions {
-            display: flex;
-            flex-wrap: wrap;
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            margin-top: 30px
+            padding: 0;
+            margin: 28px 0;
+            list-style: none;
         }
 
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 48px;
-            padding: 0 20px;
+        .support-grid li {
+            padding: 16px;
             border: 1px solid var(--line);
-            border-radius: 8px;
-            font-size: .9rem;
-            font-weight: 600;
-            transition: background .15s, border-color .15s
+            border-radius: var(--radius-sm);
+            background: rgba(34, 211, 238, .03);
         }
 
-        .button.primary {
-            background: var(--cyan);
-            color: var(--bg);
-            border-color: var(--cyan)
+        .support-grid li::before {
+            content: '+';
+            color: var(--primary);
+            margin-right: 12px;
         }
 
-        .button:hover {
-            background: #193247;
-            border-color: var(--cyan)
-        }
-
-        .button.primary:hover {
-            background: #8dedf9
-        }
-
-        .launch {
-            position: relative;
-            padding: 28px;
-            background: linear-gradient(145deg, #14253a, #0a1626);
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            box-shadow: 0 24px 60px #0003;
-            overflow: hidden
-        }
-
-        .launch::before {
-            position: absolute;
-            content: "";
-            height: 2px;
-            inset: 0 0 auto;
-            background: linear-gradient(90deg, var(--cyan), transparent)
-        }
-
-        .launch .eyebrow {
-            margin-bottom: 20px
-        }
-
-        .date {
-            display: block;
-            font-size: clamp(1.9rem, 3.8vw, 3rem);
-            font-weight: 700;
-            letter-spacing: -.08em;
-            white-space: nowrap;
-            line-height: 1.2
-        }
-
-        .launch h2 {
-            font-size: 1.15rem;
-            margin: 14px 0 10px
-        }
-
-        .launch p {
+        .support-note,
+        .project-status {
             color: var(--muted);
-            font-size: .95rem;
-            line-height: 1.65;
-            margin: 0
+            font-size: 13px;
         }
 
-        .launch-meta {
-            border-top: 1px solid var(--line);
-            padding-top: 18px;
-            margin-top: 24px;
-            font-family: var(--mono);
-            font-size: .77rem;
-            line-height: 1.7;
-            color: var(--cyan)
+        .project-status {
+            margin-top: auto;
+            padding-top: 20px;
         }
 
-        .upcoming {
-            padding: 0 0 56px
-        }
-
-        .section-head {
+        .home-footer-links {
             display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 16px;
-            margin-bottom: 18px
-        }
-
-        .section-head h2 {
-            font-size: 1.6rem;
-            letter-spacing: -.035em;
-            margin: 0
-        }
-
-        .section-head span {
-            font-size: .75rem;
-            color: var(--muted)
-        }
-
-        .modules {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 12px
-        }
-
-        .module {
-            border: 1px solid var(--line);
-            border-radius: 12px;
-            padding: 22px 18px;
-            background: linear-gradient(145deg, #132032, #0c1726)
-        }
-
-        .module .mono {
-            display: block;
-            margin-bottom: 16px;
-            color: var(--cyan);
-            font-size: .72rem;
-            font-weight: 600;
-            letter-spacing: .025em
-        }
-
-        .module h3 {
-            margin: 0 0 10px;
-            font-size: 1.1rem;
-            line-height: 1.3;
-            letter-spacing: -.025em
-        }
-
-        .module p {
-            margin: 0;
-            color: var(--muted);
-            font-size: .9rem;
-            line-height: 1.6
-        }
-
-        .footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
             flex-wrap: wrap;
-            gap: 16px;
-            border-top: 1px solid var(--line);
-            padding: 24px 0;
-            font-size: .75rem;
-            color: var(--muted)
+            gap: 12px 20px;
         }
 
-        .footer a:hover {
-            color: var(--cyan)
+        .home-footer-links a:hover {
+            color: var(--primary);
         }
 
-        @media(max-width:900px) {
-            .hero {
-                gap: 28px;
-                grid-template-columns: 1.2fr .8fr;
-                padding: 60px 0 44px
+        @media (min-width: 769px) and (max-width: 1050px) {
+            .site-header .navigation {
+                gap: 12px;
             }
 
-            .modules {
-                grid-template-columns: repeat(2, minmax(0, 1fr))
+            .site-header .logo img {
+                height: 65px;
             }
         }
 
-        @media(max-width:650px) {
-            .page {
-                padding: 0 20px
-            }
-
-            header {
-                padding: 18px 0
-            }
-
-            .logo {
-                height: 48px;
-                max-width: 125px
-            }
-
-            .status {
-                font-size: .65rem;
-                letter-spacing: 0
-            }
-
-            .hero {
+        @media (max-width: 650px) {
+            .support-grid {
                 grid-template-columns: 1fr;
-                padding: 48px 0 36px;
-                gap: 28px
-            }
-
-            h1 {
-                font-size: clamp(2.7rem, 11vw, 4.2rem)
-            }
-
-            .launch {
-                padding: 22px
-            }
-
-            .modules {
-                grid-template-columns: 1fr;
-                gap: 10px
-            }
-
-            .module {
-                padding: 18px
-            }
-
-            .module .mono {
-                margin-bottom: 8px
-            }
-
-            .section-head {
-                display: block
-            }
-
-            .section-head span {
-                display: block;
-                margin-top: 7px
-            }
-
-            .upcoming {
-                padding-bottom: 36px
-            }
-
-            .footer {
-                font-size: .7rem
-            }
-        }
-
-        @media(prefers-reduced-motion:reduce) {
-            html {
-                scroll-behavior: auto
-            }
-
-            * {
-                transition: none !important
             }
         }
     </style>
@@ -414,57 +115,182 @@
 
 <body>
     <div class="page">
-        <header>
-            <a href="./" aria-label="Running Coder home"><img src="logo.png" alt="Running Coder" class="logo"></a>
-            <div class="status">Building in public</div>
+        <header class="site-header">
+            <a href="./" class="logo"><img src="logo.png" alt="Running Coder"></a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="main-nav">☰</button>
+            <nav class="navigation" id="main-nav" aria-label="Main navigation">
+                <a href="./" class="active" aria-current="page">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#training">Training</a>
+                <a href="academy/">Academy</a>
+                <a href="blog/">Insights</a>
+                <a href="about/">About</a>
+                <a href="#support">Support</a>
+            </nav>
+            <a class="github-button" href="https://github.com/KlemenMDev">GitHub</a>
         </header>
         <main>
-            <section class="hero" aria-labelledby="heading">
-                <div>
+            <section class="hero">
+                <div class="hero-copy">
                     <p class="eyebrow">// RUNNING + CODE + DATA</p>
-                    <h1 id="heading">Optimizing the<br><span class="accent">Human Engine.</span></h1>
-                    <p class="lead">I run. I ride. I code.</p>
-                    <p class="description">Building tools to train smarter and documenting the journey along the way.
-                        Real training, real data and software built one commit at a time.</p>
+                    <h1>Optimizing the<br><span class="glow accent">Human Engine.</span></h1>
+                    <h2>I run. I ride. I code.</h2>
+                    <p>I’m Klemen, a runner and developer from Slovenia. I’m training for Barcelona and building
+                        Training Hub to track the work behind each race.</p>
                     <div class="actions">
-                        <a href="https://www.instagram.com/running.coder/" class="button primary">Follow the journey</a>
-                        <a href="https://github.com/KlemenMDev" class="button">View GitHub</a>
+                        <a class="button primary" href="#projects">Explore Projects</a>
+                        <a class="button" href="blog/article.html?id=road-to-barcelona-2027">Road to Barcelona</a>
                     </div>
                 </div>
-                <aside class="launch" aria-label="Planned launch">
-                    <p class="eyebrow">// NEXT RELEASE</p>
-                    <time datetime="2027-01-01" class="date">01.01.2027</time>
-                    <h2>A new chapter begins.</h2>
-                    <p>A new Running Coder website, with projects, training resources and the road to Barcelona.</p>
-                    <div class="launch-meta">Planned website launch · January 2027<br>Apps and resources released in
-                        stages.</div>
-                </aside>
+                <figure class="hero-photo">
+                    <img src="assets/images/hero-athens.webp" alt="Running Coder at the Athens Marathon"
+                        fetchpriority="high">
+                    <figcaption class="hero-caption"><span>ATHENS MARATHON • 2026</span><strong>The journey
+                            continues.</strong></figcaption>
+                </figure>
             </section>
-            <section class="upcoming" aria-labelledby="upcoming">
-                <div class="section-head">
-                    <h2 id="upcoming">What's coming</h2><span class="mono">2027 / IN DEVELOPMENT</span>
+            <section class="live-status" id="live" aria-labelledby="live-heading">
+                <div class="live-header">
+                    <div>
+                        <p class="eyebrow">// HUMAN ENGINE</p>
+                        <h2 id="live-heading">Live status</h2>
+                    </div>
+                    <p class="live-update" id="live-updated" role="status">Loading status…</p>
                 </div>
-                <div class="modules">
-                    <article class="module"><span class="mono">PERFORMANCE DATA</span>
+                <div class="live-grid">
+                    <article class="live-card live-today">
+                        <div class="live-card-head">
+                            <h3>Today's training</h3>
+                            <time id="live-today-date"></time>
+                        </div>
+                        <div id="live-sessions">
+                            <p>Loading training log…</p>
+                        </div>
+                        <a class="live-link" href="blog/article.html?id=road-to-barcelona-2027">Road to Barcelona →</a>
+                    </article>
+                    <article class="live-card">
+                        <h3>Weekly progress</h3>
+                        <div class="live-value" id="live-weekly">—</div>
+                        <progress id="live-progress" max="1" value="0" aria-label="Weekly running progress"
+                            hidden></progress>
+                        <p id="live-weekly-detail">Loading weekly data…</p>
+                        <p id="live-last-week"></p>
+                    </article>
+                    <article class="live-card">
+                        <h3>Next race</h3>
+                        <div class="live-value" id="live-countdown">—</div>
+                        <strong id="live-race"></strong>
+                        <p id="live-race-detail"></p>
+                    </article>
+                    <article class="live-card">
+                        <h3>Code.log</h3>
+                        <div class="live-value live-text" id="live-project">—</div>
+                        <p id="live-build"></p>
+                        <a class="live-link" href="https://github.com/KlemenMDev">GitHub profile →</a>
+                    </article>
+                    <article class="live-card">
+                        <h3>Learning.log</h3>
+                        <div class="live-value live-text" id="live-learning">—</div>
+                        <p id="live-learning-detail"></p>
+                    </article>
+                    <article class="live-card">
+                        <h3>Current goals</h3>
+                        <ul id="live-goals" class="live-goals"></ul>
+                    </article>
+                </div>
+                <div class="live-footer"><span>Training &amp; development log · Published updates</span><a
+                        href="academy/#library">Explore Academy →</a></div>
+                <noscript>
+                    <p>Enable JavaScript to view the daily status.</p>
+                </noscript>
+            </section>
+            <section class="section" id="projects">
+                <p class="eyebrow">// PROJECTS</p>
+                <h2>Tools I use in training.</h2>
+                <div class="cards three">
+                    <article class="card card-body feature">
+                        <p class="eyebrow">PERSONAL ALPHA · V0.1</p>
                         <h3>Training Hub</h3>
-                        <p>One place for your runs, rides, workouts and training insights.</p>
+                        <p>I plan intervals, log rides and compare running volume across weeks in one app. My training
+                            history stays in a local database I can export.</p>
+                        <div class="tags"><span>Python</span><span>Desktop</span><span>Android</span></div>
+                        <a href="training-hub.html" class="project-link">Explore Training Hub →</a>
                     </article>
-                    <article class="module"><span class="mono">FREE RESOURCES</span>
-                        <h3>Free Training Resources</h3>
-                        <p>Downloadable plans and practical sessions for runners and cyclists.</p>
+                    <article class="card card-body feature">
+                        <p class="eyebrow">IN DEVELOPMENT</p>
+                        <h3>Basketball Skills Lab</h3>
+                        <p>A personal basketball training app for building structured skill workouts, organizing video
+                            drills and developing game understanding.</p>
+                        <div class="tags"><span>Python</span><span>Skills</span><span>Basketball IQ</span></div>
+                        <span class="project-status">Project preview coming soon.</span>
                     </article>
-                    <article class="module"><span class="mono">RUNNING.LOG</span>
-                        <h3>Road to Barcelona</h3>
-                        <p>Follow my half marathon and marathon build, with training data and lessons learned.</p>
-                    </article>
-                    <article class="module"><span class="mono">BUILD IN PUBLIC</span>
-                        <h3>Running, Code &amp; Data</h3>
-                        <p>Training experiments, performance insights and the process of building better tools.</p>
+                    <article class="card card-body feature">
+                        <p class="eyebrow">WORKOUT LIBRARY</p>
+                        <h3>Running Coder Academy</h3>
+                        <p>Find a workout for your next session. Filter the library by sport, experience level and
+                            training goal.</p>
+                        <div class="tags"><span>Running</span><span>Cycling</span><span>Training plans</span></div>
+                        <a href="academy/#library" class="project-link">Browse workouts →</a>
                     </article>
                 </div>
+            </section>
+            <section class="section" id="training">
+                <p class="eyebrow">// PERFORMANCE</p>
+                <h2>The numbers behind the journey.</h2>
+                <div class="cards three">
+                    <article class="card metric"><span>MARATHON PB</span><strong>3:18</strong><small>Berlin ·
+                            rounded</small></article>
+                    <article class="card metric"><span>HALF MARATHON
+                            PB</span><strong>1:26:47</strong><small>Ljubljana</small></article>
+                    <article class="card metric"><span>NEXT
+                            CHALLENGE</span><strong>2027</strong><small>Barcelona</small></article>
+                </div>
+            </section>
+            <section class="section" id="blog">
+                <p class="eyebrow">// INSIGHTS</p>
+                <h2>From the log.</h2>
+                <div class="cards three" id="home-articles"></div>
+                <a class="project-link" href="blog/">All insights →</a>
+            </section>
+            <section class="section about" id="about">
+                <div>
+                    <p class="eyebrow">// ABOUT</p>
+                    <h2>Hi, I'm Klemen.</h2>
+                    <p>A runner, cyclist and aspiring developer from Slovenia.</p>
+                    <p>Running Coder is where I document the process of improving as an athlete and building useful
+                        software along the way.</p>
+                    <a class="button" href="https://www.instagram.com/running.coder/">Follow the journey</a>
+                </div>
+                <div class="about-mark"><img src="logo.png" alt="Running Coder"></div>
+            </section>
+            <section class="section support-section" id="support" aria-labelledby="support-heading">
+                <p class="eyebrow">// SUPPORT THE PROJECT</p>
+                <h2 id="support-heading">Help build the Human Engine.</h2>
+                <p class="support-description">Running Coder is an independent project exploring endurance sports,
+                    technology, data and human performance.</p>
+                <ul class="support-grid">
+                    <li>Software &amp; app development</li>
+                    <li>Sports science &amp; research</li>
+                    <li>Training &amp; measurement equipment</li>
+                    <li>Photography &amp; video production</li>
+                    <li>Hosting &amp; infrastructure</li>
+                    <li>Free training resources</li>
+                </ul>
+                <p class="support-description">If you find the project useful, a voluntary contribution helps me keep
+                    building and sharing free resources.</p>
+                <a class="button primary" href="https://buymeacoffee.com/klemenmaga2" target="_blank"
+                    rel="noopener noreferrer">Buy me a coffee</a>
+                <p class="support-note">No memberships. No subscriptions. Just optional support.</p>
             </section>
         </main>
-        <footer class="footer"><span>© 2026 RUNNINGCODER.DEV</span><span>RUN // CODE // MEASURE // REPEAT</span>
+        <footer>
+            <span>© 2027 RUNNINGCODER.DEV</span><span>RUN // CODE // MEASURE // REPEAT</span>
+            <div class="home-footer-links">
+                <a href="https://www.instagram.com/running.coder/">Instagram</a>
+                <a href="https://github.com/KlemenMDev">GitHub</a>
+                <a href="https://buymeacoffee.com/klemenmaga2" target="_blank" rel="noopener noreferrer">Support</a>
+            </div>
         </footer>
     </div>
 </body>

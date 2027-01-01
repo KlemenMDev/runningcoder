@@ -1,0 +1,250 @@
+/* Human Engine live status — inherits the site's design tokens */
+.live-status {
+    margin: 0 0 4px;
+    padding: clamp(18px, 3vw, 30px);
+    border: 1px solid var(--line, #23354b);
+    border-radius: var(--radius-lg, 16px);
+    background: linear-gradient(135deg, var(--panel, #101c2c), var(--bg, #06101e));
+}
+
+.live-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.live-header .eyebrow {
+    margin-bottom: 6px;
+}
+
+.live-header h2 {
+    margin: 0;
+    font-size: clamp(23px, 3vw, 32px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+}
+
+.live-update,
+.live-footer {
+    color: var(--muted, #a3b2c5);
+    font: 11px/1.6 var(--font-mono, monospace);
+}
+
+.live-update {
+    margin: 0;
+}
+
+.live-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.live-card {
+    border: 1px solid var(--line, #23354b);
+    border-radius: var(--radius-md, 12px);
+    padding: 18px;
+    min-width: 0;
+    background: var(--panel, #101c2c);
+    overflow-wrap: anywhere;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.live-card h3 {
+    margin: 0 0 14px;
+    color: var(--primary, #22d3ee);
+    font: 600 11px/1.4 var(--font-mono, monospace);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.live-card p {
+    margin: 8px 0 0;
+    color: var(--muted, #a3b2c5);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.live-card strong {
+    font-size: 14px;
+}
+
+.live-today {
+    grid-column: span 2;
+}
+
+.live-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+}
+
+.live-card-head time {
+    color: var(--muted, #a3b2c5);
+    font: 11px var(--font-mono, monospace);
+}
+
+.live-value {
+    font-size: 32px;
+    font-weight: 750;
+    color: var(--text, #f1f5f9);
+    letter-spacing: -.04em;
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.live-value.live-text {
+    font-size: 21px;
+}
+
+.live-card progress {
+    width: 100%;
+    height: 9px;
+    accent-color: var(--primary, #22d3ee);
+    margin-top: 10px;
+}
+
+.live-card progress[hidden] {
+    display: none;
+}
+
+.live-link {
+    color: var(--primary, #22d3ee);
+    font-size: 12px;
+    font-weight: 600;
+    padding-top: 14px;
+    margin-top: auto;
+}
+
+.live-link:hover,
+.live-footer a:hover {
+    text-decoration: underline;
+}
+
+.live-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 16px;
+}
+
+.live-footer a {
+    color: var(--primary, #22d3ee);
+}
+
+.live-goals {
+    margin: 0;
+    padding-left: 17px;
+    color: var(--muted, #a3b2c5);
+    font-size: 13px;
+}
+
+.live-goals li+li {
+    margin-top: 8px;
+}
+
+#live-sessions {
+    width: 100%;
+}
+
+.live-session+.live-session {
+    border-top: 1px solid var(--line, #23354b);
+    padding-top: 14px;
+    margin-top: 14px;
+}
+
+.live-session-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.live-session-top strong {
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.live-session-state {
+    border: 1px solid var(--line, #23354b);
+    color: var(--primary, #22d3ee);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font: 10px var(--font-mono, monospace);
+    text-transform: uppercase;
+}
+
+.live-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    margin: 12px 0 0;
+}
+
+.live-metrics div {
+    min-width: 60px;
+}
+
+.live-metrics dt {
+    font: 10px var(--font-mono, monospace);
+    color: var(--muted, #a3b2c5);
+    text-transform: uppercase;
+}
+
+.live-metrics dd {
+    margin: 4px 0 0;
+    font-size: 17px;
+    font-weight: 650;
+}
+
+@media(max-width:850px) {
+    .live-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width:540px) {
+    .live-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .live-today {
+        grid-column: auto;
+    }
+
+    .live-card {
+        padding: 15px;
+    }
+}
+
+/* Live Dashboard – Goals layout */
+
+.live-grid>.live-card:last-child {
+    grid-column: 1 / -1;
+}
+
+.live-goals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 24px;
+}
+
+.live-goals li+li {
+    margin-top: 0;
+}
+
+@media (max-width: 650px) {
+    .live-goals {
+        grid-template-columns: 1fr;
+    }
+}

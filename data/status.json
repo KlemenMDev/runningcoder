@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-30",
+  "training": [],
+  "weekly": {
+    "weekStart": "2026-12-28",
+    "targetKm": 110,
+    "completedKm": null
+  },
+  "lastReportedWeekKm": 98,
+  "races": [
+    {"name":"Barcelona Half Marathon","date":"2027-02-14","goal":"Sub-1:30"},
+    {"name":"Barcelona Marathon","date":"2027-03-14","goal":"3:10:00"}
+  ],
+  "development": {
+    "project": "Training Hub",
+    "latest": "Running Coder website — Academy V2 and Support section",
+    "stack": "Python · Flet · Supabase"
+  },
+  "learning": {
+    "topic": "Python & SQL",
+    "detail": "Python fundamentals, databases and practical projects."
+  },
+  "goals": [
+    "Barcelona half marathon under 1:30",
+    "Barcelona marathon — target 3:10",
+    "Improve Training Hub and Basketball Skills Lab",
+    "Publish free training guides and workouts"
+  ]
+}

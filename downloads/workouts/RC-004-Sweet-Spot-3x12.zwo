@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Running Coder</author>
+  <name>RC 004 Sweet Spot 3x12</name>
+  <description>Three 12 minute blocks at 90 percent FTP, with 4 minute easy recoveries. Reduce intensity if needed. Free workout from runningcoder.dev. Set a current FTP; this is a general workout, not individual coaching.</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.75" />
+    <SteadyState Duration="720" Power="0.9" />
+    <SteadyState Duration="240" Power="0.55" />
+    <SteadyState Duration="720" Power="0.9" />
+    <SteadyState Duration="240" Power="0.55" />
+    <SteadyState Duration="720" Power="0.9" />
+    <Cooldown Duration="360" PowerLow="0.6" PowerHigh="0.4" />
+  </workout>
+</workout_file>
