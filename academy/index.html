@@ -47,6 +47,37 @@
         .featured-card {
             min-width: 0
         }
+
+        .guide-downloads {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .guide-downloads .button {
+            text-align: center;
+            flex: 1 1 145px;
+        }
+
+        .resource-footer a {
+            color: var(--primary, #22d3ee);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .resource-footer a:focus-visible,
+        .guide-downloads a:focus-visible {
+            outline: 2px solid var(--primary, #22d3ee);
+            outline-offset: 4px;
+        }
+
+        .academy-notice {
+            margin-top: 20px;
+            color: var(--muted);
+            font-size: 14px;
+        }
     </style>
 </head>
 
@@ -65,9 +96,10 @@
                     href="#library" class="button button-secondary">Workout library →</a></div>
         </section>
         <nav class="academy-nav" aria-label="Academy sections"><a href="#guides">Training Guides</a><a
-                href="#library">Workout Library</a><a href="#performance">Human Performance</a></nav>
+                href="#library">Workout Library</a></nav>
         <section class="section featured-section" id="guides"><span class="eyebrow">// HUMAN ENGINE SERIES</span>
             <h2>Featured training guides</h2>
+            <p class="section-description">Two free, six-week guides. Each contains 36 pages of training plans, session instructions, intensity guidance, recovery, strength, mobility and a weekly training diary. Choose a dark digital edition or a light, printer-friendly edition. No account or payment required.</p>
             <div class="featured-grid">
                 <article class="featured-card">
                     <div class="guide-cover"><span class="eyebrow">HUMAN ENGINE SERIES / 001</span>
@@ -79,12 +111,15 @@
                     <div class="featured-top"><span class="level intermediate">Intermediate</span><span
                             class="free-label">FREE PDF</span></div>
                     <p class="featured-subtitle">6-Week Foundation Program</p>
-                    <p>Build aerobic endurance with easy running, long runs, strides and recovery.</p>
-                    <p>Light &amp; dark editions planned.</p><span class="coming-soon">Coming soon</span>
+                    <p>Build aerobic endurance with four running days per week, easy runs, long runs, relaxed strides and a lighter recovery week. Best suited to runners with an established routine.</p>
+                    <p class="academy-notice">36 pages · English · Free</p><div class="guide-downloads" aria-label="PDF editions">
+                        <a class="button button-primary" href="../downloads/guides/Running-Coder-Guide-001-The-Aerobic-Base-Digital.pdf" download>Digital PDF ↓</a>
+                        <a class="button button-secondary" href="../downloads/guides/Running-Coder-Guide-001-The-Aerobic-Base-Print.pdf" download>Print PDF ↓</a>
+                    </div>
                 </article>
                 <article class="featured-card">
                     <div class="guide-cover"><span class="eyebrow">HUMAN ENGINE SERIES / 002</span>
-                        <h3>Norwegian Singles</h3><svg viewBox="0 0 160 65" aria-hidden="true">
+                        <h3>Norwegian Singles Inspired</h3><svg viewBox="0 0 160 65" aria-hidden="true">
                             <path d="M0 55 H12 V12 H47 V48 H59 V12 H94 V48 H106 V12 H141 V55 H160" fill="none"
                                 stroke="#22d3ee" stroke-width="2" />
                         </svg>
@@ -92,21 +127,23 @@
                     <div class="featured-top"><span class="level advanced">Advanced</span><span class="free-label">FREE
                             PDF</span></div>
                     <p class="featured-subtitle">Norwegian-inspired threshold guide</p>
-                    <p>Explore controlled single threshold sessions, aerobic volume and recovery.</p>
-                    <p>Light &amp; dark editions planned.</p><span class="coming-soon">Coming soon</span>
+                    <p>Explore controlled single threshold sessions, easy aerobic volume and recovery. Designed for experienced runners who already tolerate a consistent five-day running routine.</p>
+                    <p class="academy-notice">36 pages · English · Free</p><div class="guide-downloads" aria-label="PDF editions">
+                        <a class="button button-primary" href="../downloads/guides/Running-Coder-Guide-002-Norwegian-Singles-Inspired-Digital.pdf" download>Digital PDF ↓</a>
+                        <a class="button button-secondary" href="../downloads/guides/Running-Coder-Guide-002-Norwegian-Singles-Inspired-Print.pdf" download>Print PDF ↓</a>
+                    </div>
                 </article>
             </div>
         </section>
         <section class="section" id="library"><span class="eyebrow">// TRAINING LIBRARY</span>
-            <h2>Find your next training block.</h2>
-            <p class="section-description">Browse planned resources by sport, experience and training goal.</p>
+            <h2>Find your next workout or guide.</h2>
+            <p class="section-description">Browse free, available resources by sport, experience and training goal. Cycling workouts use percentages of your own FTP, not fixed watts.</p>
+            <div class="academy-notice"><strong>Using ZWO files:</strong> import on a supported Mac or PC using the <a class="academy-link" href="https://support.zwift.com/en_us/-ryGOTVEPs" target="_blank" rel="noopener noreferrer">Zwift custom workout instructions</a>. Adjust intensity to your current fitness; skip or reduce demanding workouts when needed.</div>
             <div class="filter-panel">
                 <div class="filter-field"><label for="sport-filter">SPORT</label><select id="sport-filter">
                         <option value="all">All sports</option>
                         <option value="running">Running</option>
                         <option value="cycling">Cycling</option>
-                        <option value="strength">Strength &amp; Core</option>
-                        <option value="mobility">Mobility</option>
                     </select></div>
                 <div class="filter-field"><label for="level-filter">EXPERIENCE</label><select id="level-filter">
                         <option value="all">All levels</option>
@@ -116,164 +153,83 @@
                     </select></div>
                 <div class="filter-field"><label for="goal-filter">TRAINING GOAL</label><select id="goal-filter">
                         <option value="all">All goals</option>
-                        <option value="beginner">Start Running</option>
                         <option value="base">Base Building</option>
-                        <option value="5k">5K</option>
-                        <option value="10k">10K</option>
-                        <option value="half">Half Marathon</option>
-                        <option value="marathon">Marathon</option>
                         <option value="endurance">Endurance</option>
                         <option value="threshold">Threshold / Sweet Spot</option>
                         <option value="vo2">VO2 Max</option>
-                        <option value="strength">Strength</option>
                         <option value="recovery">Recovery</option>
                     </select></div><button type="button" id="reset-filters" class="button button-secondary">Reset
                     Filters</button>
             </div>
             <p id="results-count" class="results-count" aria-live="polite"></p>
             <div class="card-grid" id="library-grid">
-                <article class="card resource-card" data-sport="running" data-level="beginner" data-goal="beginner 5k">
-                    <span class="resource-category">RUNNING</span>
-                    <h3>Start Running</h3>
-                    <p>8 weeks to your first 5K</p><span class="level beginner">Beginner</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
-                </article>
+
                 <article class="card resource-card" data-sport="running" data-level="intermediate"
                     data-goal="base endurance"><span class="resource-category">RUNNING</span>
                     <h3>The Aerobic Base</h3>
                     <p>6-week foundation program</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
+                    <div class="resource-footer"><span>PDF</span><a href="#guides">Choose edition →</a></div>
                 </article>
                 <article class="card resource-card" data-sport="running" data-level="advanced"
                     data-goal="base threshold"><span class="resource-category">RUNNING</span>
                     <h3>Norwegian Singles</h3>
                     <p>Controlled threshold development</p><span class="level advanced">Advanced</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
+                    <div class="resource-footer"><span>PDF</span><a href="#guides">Choose edition →</a></div>
                 </article>
-                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="5k"><span
-                        class="resource-category">RUNNING</span>
-                    <h3>5K Performance</h3>
-                    <p>Race-specific preparation</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
-                </article>
-                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="10k"><span
-                        class="resource-category">RUNNING</span>
-                    <h3>10K Performance</h3>
-                    <p>Endurance and speed</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
-                </article>
-                <article class="card resource-card" data-sport="running" data-level="beginner" data-goal="half"><span
-                        class="resource-category">RUNNING</span>
-                    <h3>First Half Marathon</h3>
-                    <p>Prepare for 21.1 km</p><span class="level beginner">Beginner</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
-                </article>
-                <article class="card resource-card" data-sport="running" data-level="intermediate" data-goal="marathon">
-                    <span class="resource-category">RUNNING</span>
-                    <h3>Marathon Preparation</h3>
-                    <p>Build marathon endurance</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>PDF</span><span>Coming soon</span></div>
-                </article>
+
+
+
+
                 <article class="card resource-card" data-sport="cycling" data-level="beginner" data-goal="recovery">
                     <span class="resource-category">CYCLING</span>
                     <h3>Recovery Spin</h3>
-                    <p>45 min · 50–60% FTP</p><span class="level beginner">Beginner</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>45 min · 55% FTP main block</p><span class="level beginner">Beginner</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-001-Recovery-Spin.zwo" download>Download ↓</a></div>
                 </article>
                 <article class="card resource-card" data-sport="cycling" data-level="intermediate"
                     data-goal="base endurance"><span class="resource-category">CYCLING</span>
                     <h3>Aerobic Engine</h3>
-                    <p>60 min · 65–75% FTP</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>60 min · 68% FTP main block</p><span class="level intermediate">Intermediate</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-002-Aerobic-Engine.zwo" download>Download ↓</a></div>
                 </article>
                 <article class="card resource-card" data-sport="cycling" data-level="intermediate"
                     data-goal="endurance"><span class="resource-category">CYCLING</span>
                     <h3>Endurance Builder</h3>
-                    <p>90 min · 65–75% FTP</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>90 min · 68% FTP main block</p><span class="level intermediate">Intermediate</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-003-Endurance-Builder.zwo" download>Download ↓</a></div>
                 </article>
                 <article class="card resource-card" data-sport="cycling" data-level="intermediate"
                     data-goal="threshold"><span class="resource-category">CYCLING</span>
                     <h3>Sweet Spot 3 × 12</h3>
-                    <p>60 min · 88–94% FTP intervals</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>60 min · 3 × 12 min at 90% FTP</p><span class="level intermediate">Intermediate</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-004-Sweet-Spot-3x12.zwo" download>Download ↓</a></div>
                 </article>
                 <article class="card resource-card" data-sport="cycling" data-level="advanced" data-goal="threshold">
                     <span class="resource-category">CYCLING</span>
                     <h3>Threshold 3 × 10</h3>
-                    <p>60 min · 95–100% FTP intervals</p><span class="level advanced">Advanced</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>60 min · 3 × 10 min at 97% FTP</p><span class="level advanced">Advanced</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-005-Threshold-3x10.zwo" download>Download ↓</a></div>
                 </article>
                 <article class="card resource-card" data-sport="cycling" data-level="advanced" data-goal="vo2"><span
                         class="resource-category">CYCLING</span>
                     <h3>VO2 Max 5 × 3</h3>
-                    <p>50 min · 110–115% FTP intervals</p><span class="level advanced">Advanced</span>
-                    <div class="resource-footer"><span>ZWO</span><span>Coming soon</span></div>
+                    <p>50 min · 5 × 3 min at 112% FTP</p><span class="level advanced">Advanced</span>
+                    <div class="resource-footer"><span>ZWO</span><a href="../downloads/workouts/RC-006-VO2-Max-5x3.zwo" download>Download ↓</a></div>
                 </article>
-                <article class="card resource-card" data-sport="strength" data-level="beginner" data-goal="strength">
-                    <span class="resource-category">STRENGTH</span>
-                    <h3>Runner&#x27;s Strength Foundation</h3>
-                    <p>General strength and movement control</p><span class="level beginner">Beginner</span>
-                    <div class="resource-footer"><span>Guide</span><span>Coming soon</span></div>
-                </article>
-                <article class="card resource-card" data-sport="strength" data-level="intermediate"
-                    data-goal="strength"><span class="resource-category">STRENGTH</span>
-                    <h3>Core Stability</h3>
-                    <p>Trunk stability and controlled movement</p><span class="level intermediate">Intermediate</span>
-                    <div class="resource-footer"><span>Guide</span><span>Coming soon</span></div>
-                </article>
-                <article class="card resource-card" data-sport="mobility" data-level="beginner intermediate advanced"
-                    data-goal="recovery"><span class="resource-category">MOBILITY</span>
-                    <h3>Daily Mobility Routine</h3>
-                    <p>Practical mobility for endurance athletes</p><span class="level beginner">All levels</span>
-                    <div class="resource-footer"><span>Guide</span><span>Coming soon</span></div>
-                </article>
+
+
+
             </div>
             <div id="empty-state" class="empty-state" hidden>
                 <h3>No matching resources</h3>
                 <p>Try different filters.</p>
             </div>
         </section>
-        <section class="section" id="performance"><span class="eyebrow">// HUMAN PERFORMANCE</span>
-            <h2>Understand your engine.</h2>
-            <div class="card-grid">
-                <article class="card">
-                    <h3>Training Science</h3>
-                    <p>Aerobic development, threshold training and performance metrics.</p><span
-                        class="planned">Planned</span>
-                </article>
-                <article class="card">
-                    <h3>Recovery &amp; Nutrition</h3>
-                    <p>Fueling, sleep and recovery strategies.</p><span class="planned">Planned</span>
-                </article>
-                <article class="card">
-                    <h3>Strength &amp; Mobility</h3>
-                    <p>Practical movement resources for endurance athletes.</p><span class="planned">Planned</span>
-                </article>
-            </div>
-        </section>
-        <section class="section"><span class="eyebrow">// RESOURCE FORMATS</span>
-            <h2>Built for your training routine.</h2>
-            <div class="card-grid">
-                <article class="card">
-                    <h3>Training PDFs</h3>
-                    <p>Structured plans and session descriptions.</p><span class="planned">Light &amp; dark editions
-                        planned</span>
-                </article>
-                <article class="card">
-                    <h3>Structured Workouts</h3>
-                    <p>Downloadable ZWO files for compatible platforms.</p><span class="planned">Coming soon</span>
-                </article>
-                <article class="card">
-                    <h3>Training Hub</h3>
-                    <p>Future integration with Training Hub.</p><a class="academy-link"
-                        href="../training-hub.html">Explore Training Hub →</a>
-                </article>
-            </div>
-        </section>
+
+
         <section class="cta"><span class="eyebrow">// THE JOURNEY CONTINUES</span>
             <h2>Build your engine.</h2>
-            <p>Follow Running Coder for new training resources and development updates.</p>
+            <p>All current guides and workouts are free. If you find them useful, optional one-time support helps fund resources, equipment and website development. No membership or subscription required.</p>
             <div class="actions"><a class="button button-primary"
                     href="https://www.instagram.com/running.coder/">Instagram</a><a class="button button-secondary"
                     href="https://www.threads.net/@running.coder">Threads</a><a class="button button-secondary"

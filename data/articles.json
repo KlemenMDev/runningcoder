@@ -1,44 +1,134 @@
 [
     {
-        "id": "road-to-barcelona-002",
-        "title": "Road to Barcelona 002 — Keep the Easy Days Easy",
-        "category": "Road to Barcelona",
-        "date": "2026-12-22",
-        "readTime": "2 min read",
+        "id": "the-running-coder-journey",
+        "title": "The Running Coder Journey: Where Endurance Meets Technology",
+        "category": "Development Log",
+        "date": "2026-12-30",
+        "readTime": "6 min read",
         "image": "../assets/images/hero-athens.webp",
-        "imageAlt": "Running the Athens Marathon in 2026",
-        "excerpt": "A controlled 12 km easy run during the opening week of my Barcelona half marathon and marathon preparation.",
+        "imageAlt": "Klemen Magajne running the Athens Marathon in 2026",
+        "excerpt": "How my endurance journey, curiosity about performance data and software development came together in Running Coder — and where the project is heading next.",
         "content": [
             {
                 "type": "paragraph",
-                "text": "The Road to Barcelona continues. The focus today was simple: keep the easy days easy and prepare for the harder sessions ahead."
+                "text": "Every time I lace up my running shoes or open a code editor, I am working on a different part of the same project: becoming better at something that matters to me. One involves training the body. The other involves learning how to think through problems and build useful software. Running Coder is where these two interests meet."
+            },
+            {
+                "type": "paragraph",
+                "text": "I am Klemen Magajne, an endurance athlete and an aspiring software developer from Slovenia. This website is a place to document my progress, share what I learn and develop practical tools around sport, data and technology. It is not a finished product or a claim that I have found the perfect way to train. It is a long-term project built from everyday experiences."
             },
             {
                 "type": "heading",
-                "text": "Session Data"
+                "text": "What endurance sport has taught me"
+            },
+            {
+                "type": "paragraph",
+                "text": "Running has given me a very direct way to understand progress. You cannot download fitness, skip the difficult weeks or expect every session to produce a personal best. You have to accumulate work, recover from it and adapt the plan when life changes. The same principle is starting to shape the way I approach learning software development."
+            },
+            {
+                "type": "paragraph",
+                "text": "Over the years, I have completed marathons in Rotterdam, Valencia, Ljubljana, Berlin and Athens. My best marathon performance so far is around 3 hours and 18 minutes, achieved in Berlin. My half marathon personal best is 1:26:47, from Ljubljana. These results matter to me, but they are only part of the story. Behind every finish time are weeks of preparation, decisions about intensity, ordinary easy runs and lessons from races that did not go exactly as planned."
+            },
+            {
+                "type": "paragraph",
+                "text": "In November 2026, I completed the Athens Authentic Marathon in 3:28:37. Athens was another reminder that endurance is not simply a question of trying harder. The course, pacing, preparation and ability to sustain effort all matter. I can learn something from a race without pretending the result tells me everything about my fitness."
+            },
+            {
+                "type": "paragraph",
+                "text": "Cycling provides another perspective. Indoor training lets me work with power, cadence and structured sessions, while outdoor rides bring changing terrain and conditions into the picture. I also enjoy recreational basketball, where acceleration, coordination, footwork and decision-making present a completely different kind of challenge. These activities are part of why I want Running Coder to grow beyond running alone."
+            },
+            {
+                "type": "heading",
+                "text": "From collecting numbers to asking better questions"
+            },
+            {
+                "type": "paragraph",
+                "text": "Modern sports devices give us more information than ever. I use a COROS watch, cycling power data and training platforms to review sessions. Pace, heart rate, duration, distance and power are useful starting points, but the interesting question is what they can tell us when we look at them together."
+            },
+            {
+                "type": "paragraph",
+                "text": "For example, after Athens I began experimenting with a controlled, single-session threshold approach inspired by Norwegian endurance training. I had recorded a three-by-ten-minute session on 29 October and repeated a similar session on 2 December. The recorded interval averages moved from roughly 4:28/km to 4:24/km, while average heart rate during the repetitions decreased from approximately 162 to 156 beats per minute. Those numbers were encouraging, but they are observations, not proof that one training method caused the improvement. Temperature, terrain, fatigue, fueling and measurement quality can influence the comparison."
+            },
+            {
+                "type": "paragraph",
+                "text": "This is the kind of analysis I want to explore more systematically: define the question, identify comparable sessions, keep the conditions in mind and avoid turning every number into a definitive conclusion. A useful tool should make it easier to understand uncertainty, not hide it behind a colourful chart."
+            },
+            {
+                "type": "heading",
+                "text": "Learning to build software"
+            },
+            {
+                "type": "paragraph",
+                "text": "My interest in technology naturally connects with that curiosity about data. Instead of relying only on ready-made tools, I started learning how applications work and how to build my own."
+            },
+            {
+                "type": "paragraph",
+                "text": "Python is a central part of my current learning journey. I am also working with SQL, SQLite, JSON, CSV, HTML, CSS and JavaScript. Version control with Git and GitHub is becoming part of my everyday workflow. I am still developing my understanding of these technologies, especially backend systems, application architecture, databases and testing. I prefer to be honest about that rather than present myself as an experienced software engineer before I have earned that experience."
+            },
+            {
+                "type": "paragraph",
+                "text": "Personal projects give these subjects a practical purpose. A training application helps me understand how data moves from an external API into storage and then into a user interface. A basketball workout builder turns the abstract idea of a timer into something with real requirements, such as pausing a workout, changing exercises and saving a session. A website introduces the challenge of presenting information in a way that makes sense on different screens."
+            },
+            {
+                "type": "paragraph",
+                "text": "There is a satisfying connection between improvement in sport and learning to code. Both require feedback. A difficult session can reveal a weakness in my preparation; a bug can reveal a weakness in my understanding of a program. Neither is necessarily a failure. The goal is to learn from the feedback and make the next attempt a little better."
+            },
+            {
+                "type": "heading",
+                "text": "The Running Coder ecosystem"
+            },
+            {
+                "type": "paragraph",
+                "text": "The project currently has several connected parts, each with a different purpose."
             },
             {
                 "type": "list",
                 "items": [
-                    "Distance: 12.02 km",
-                    "Duration: 1:08:46",
-                    "Average pace: 5:43/km",
-                    "Average heart rate: 122 bpm",
-                    "Average power: 191 W",
-                    "Average cadence: 173 spm"
+                    "Training Hub: a multisport training application for bringing activities, calendars, goals and performance analytics into one workspace.",
+                    "Basketball Skills Lab: a personal training tool for organising drills, workout routines, timers, exercise videos and skill-development content.",
+                    "Running Coder Academy: educational resources, structured training guides and, as the library grows, indoor cycling workouts and other practical materials.",
+                    "Running Coder Insights: articles about training, performance data, development decisions and the lessons I learn while building these projects."
                 ]
             },
             {
+                "type": "paragraph",
+                "text": "I want the website to be a place where someone can discover the idea behind a tool, understand its limitations and follow its development. The aim is not to create every possible feature at once. I want to finish useful versions of the existing projects, use them regularly, learn from the problems that emerge and improve them step by step."
+            },
+            {
+                "type": "paragraph",
+                "text": "The first Human Engine Series guides, The Aerobic Base and Norwegian Singles Inspired, are prepared as six-week resources. They are intended to explain a training approach and offer a practical starting framework, rather than promise a particular race result. Free educational content and transparent explanations are an important part of the project's direction."
+            },
+            {
                 "type": "heading",
-                "text": "The Bigger Picture"
+                "text": "The next athletic challenge"
             },
             {
                 "type": "paragraph",
-                "text": "My goal is not to make every training session faster. I'm aiming for consistency, controlled easy days and enough recovery to execute the important threshold and marathon-specific workouts."
+                "text": "In 2027, my attention turns to the Barcelona half marathon and marathon. I want to see whether a consistent preparation block can improve my performance, while paying attention to recovery and the quality of the training itself. Breaking 1 hour and 30 minutes in the half marathon is an intermediate goal, and a marathon around 3 hours and 10 minutes is an ambitious target, not a prediction."
             },
             {
                 "type": "paragraph",
-                "text": "This is the beginning of a new training block, with Barcelona as the destination."
+                "text": "The Road to Barcelona series will document that process. I plan to share selected workouts, weekly progress, comparisons and reflections, including situations where a session needs to change or the plan does not go as expected. I would rather describe the real decisions behind the training than publish only the sessions that look impressive."
+            },
+            {
+                "type": "paragraph",
+                "text": "At the same time, I want to develop software skills that can lead to professional opportunities. The portfolio will show projects as they evolve, including what works, what needs improvement and what I am learning."
+            },
+            {
+                "type": "heading",
+                "text": "The long-term idea"
+            },
+            {
+                "type": "paragraph",
+                "text": "Running Coder is ultimately an experiment in continuous improvement. The slogan, Optimizing the Human Engine, is about understanding the relationship between the work we do, the information we collect and the decisions we make. It is not a demand to optimise every moment of life."
+            },
+            {
+                "type": "paragraph",
+                "text": "I want to keep building in public: share the process, make useful knowledge accessible and connect with people who enjoy endurance sport, software and thoughtful experimentation. The project is still young, and that is part of its appeal. There is room for better tools, new questions and plenty of mistakes to learn from."
+            },
+            {
+                "type": "paragraph",
+                "text": "Run. Code. Measure. Repeat."
             }
         ]
     },
@@ -46,45 +136,796 @@
         "id": "building-training-hub",
         "title": "Building My Own Training Hub",
         "category": "Development Log",
-        "date": "2026-12-22",
-        "readTime": "2 min read",
+        "date": "2026-12-30",
+        "readTime": "6 min read",
         "image": "../assets/images/training-hub/dashboard.png",
         "imageAlt": "Training Hub development dashboard",
-        "excerpt": "Bringing my running, cycling, strength and mobility activities together in one application.",
+        "excerpt": "A look inside my evolving multisport training application: Python, Flet, SQLite, activity integrations, performance analytics and the next development milestones.",
         "content": [
             {
                 "type": "paragraph",
-                "text": "My training data has always been distributed across multiple platforms. Running Coder Training Hub is my attempt to bring everything together into one practical application."
+                "text": "My training data has always been distributed across several platforms. A run might begin on my COROS watch, appear in Strava and later become part of a detailed analysis in Intervals.icu. Indoor cycling, strength work and mobility add their own information. Each service has a purpose, but switching between them makes it harder to see my entire training routine in one place."
+            },
+            {
+                "type": "paragraph",
+                "text": "Running Coder Training Hub is my response to that problem. It is a personal software project designed to bring activities, planning and performance analysis into a single workspace. It also gives me a reason to study programming, databases, user interfaces and external APIs through something I genuinely want to use."
             },
             {
                 "type": "heading",
-                "text": "The Current Prototype"
+                "text": "Starting with a real problem"
+            },
+            {
+                "type": "paragraph",
+                "text": "I did not begin with the goal of replacing established training platforms. In fact, I still use them. My starting point was a much smaller question: could I build an application that collects the information I need and presents it in a way that fits my own training?"
+            },
+            {
+                "type": "paragraph",
+                "text": "As a runner and cyclist, I want to understand more than my total distance. I want to compare training weeks, distinguish easy sessions from demanding ones, review the details of a workout and record activities that may not originate on a sports watch. Strength, mobility, basketball and breathing exercises can all be relevant to my routine, even when their data looks very different from a running activity."
+            },
+            {
+                "type": "paragraph",
+                "text": "The earliest version of Training Hub focused on the basic activity log. Once I could view imported data in a consistent interface, it became possible to think about calendars, dashboards, filters and more meaningful comparisons. That sequence was important: an attractive chart is not very useful if the underlying activity information is incomplete or inconsistent."
+            },
+            {
+                "type": "heading",
+                "text": "The technology behind the prototype"
+            },
+            {
+                "type": "paragraph",
+                "text": "The application is built with Python and Flet, with SQLite used for local data storage. Python gives me a foundation for handling data, implementing application logic and connecting to external services. Flet allows me to work on a graphical interface while keeping much of the development in Python. SQLite provides a practical way to store and query structured information locally."
+            },
+            {
+                "type": "paragraph",
+                "text": "I also use Git and GitHub to track changes. Having a history of the project is becoming increasingly important as it grows: a new feature can affect an existing one, and being able to see what changed helps when troubleshooting."
+            },
+            {
+                "type": "paragraph",
+                "text": "API integration is another major part of my learning process. I have worked on imports from COROS, Strava and Intervals.icu, as well as an initial Airofit integration and manual strength activity entry. These sources are not identical, and each requires attention to what its data actually represents."
+            },
+            {
+                "type": "paragraph",
+                "text": "The application has also progressed beyond a single local dashboard. Work on email-based accounts, session handling, settings and responsive navigation is helping me learn how a larger application is organised. These are development-stage features; the existence of an account screen does not mean the prototype has been fully security-tested or is ready for production deployment."
+            },
+            {
+                "type": "heading",
+                "text": "What the current version can do"
+            },
+            {
+                "type": "paragraph",
+                "text": "At the end of December 2026, the project already contains a working foundation for managing personal training records. I have imported activity history from October through December and used that data while developing the interface."
             },
             {
                 "type": "list",
                 "items": [
-                    "Unified activity log",
-                    "Training calendar",
-                    "Activity editing",
-                    "Weekly, monthly and yearly summaries",
-                    "Performance metrics and period comparisons"
+                    "Dashboard and activity log: review imported activities, filter by sport or period and open individual session details.",
+                    "Training calendar: see activities organised by date and keep the wider training routine in view.",
+                    "Activity management: add and edit records, including manual activities that do not arrive through an external service.",
+                    "Period summaries: explore weekly and monthly activity totals and compare the amount of work performed.",
+                    "Session analytics: review available pace, heart rate and power information through activity details and charts.",
+                    "Goals and settings: organise training objectives and configure the application experience.",
+                    "Data portability: export and import records using structured JSON and CSV formats."
                 ]
             },
             {
-                "type": "heading",
-                "text": "The Technology"
-            },
-            {
                 "type": "paragraph",
-                "text": "The application is built using Python, Flet and SQLite. Working with external APIs allows me to practice data integration while developing something I can use in my daily training."
+                "text": "The interface is being developed with both desktop and smaller screens in mind. A desktop sidebar gives access to the main sections, while a more compact mobile navigation layout is intended to make common tasks easier on a phone. Windows and Android are the initial platform targets. Mobile packaging and testing remain part of the development work rather than a completed public release."
             },
             {
                 "type": "heading",
-                "text": "What's Next?"
+                "text": "Why combining data is more complicated than it looks"
             },
             {
                 "type": "paragraph",
-                "text": "The next stages include more advanced analytics, mobile testing, additional integrations and detailed strength training features."
+                "text": "One of the biggest lessons so far is that importing activities is only the beginning of a data-integration project. Different services can describe the same workout using different field names, units, timestamps and identifiers. An average pace may be expressed as a duration per kilometre in one context and a speed in another. Some activities provide detailed samples, while others offer only summaries."
+            },
+            {
+                "type": "paragraph",
+                "text": "If the same run is synchronised through multiple platforms, the application also needs a way to recognise that it may be one activity rather than three. This is a problem I want to handle carefully as the integrations mature. It requires more than comparing activity names or assuming that two records with similar distances are identical."
+            },
+            {
+                "type": "paragraph",
+                "text": "A good data model should preserve the origin of information, account for missing values and distinguish measurements from estimates. A missing heart-rate value is not a heart rate of zero. A cycling power value does not necessarily mean the same thing as a running power estimate. These details matter when an application begins calculating statistics from the records."
+            },
+            {
+                "type": "paragraph",
+                "text": "I am using the project to practice these ideas rather than treating the database as just a place to save field values. As features grow, the structure of the data becomes an important part of the application's usefulness."
+            },
+            {
+                "type": "heading",
+                "text": "From a dashboard to a performance laboratory"
+            },
+            {
+                "type": "paragraph",
+                "text": "The Running Lab is one of the most important parts of my future direction. I want it to help me compare similar workouts, not simply display the daily numbers that most sports platforms already provide."
+            },
+            {
+                "type": "paragraph",
+                "text": "For my Barcelona preparation, I am particularly interested in comparing controlled threshold sessions, marathon-pace workouts and easy runs over time. Questions such as whether a similar pace requires less effort, whether heart rate changes during a longer run or whether the final repetitions remain consistent are more interesting to me than a single score."
+            },
+            {
+                "type": "paragraph",
+                "text": "The more advanced ideas include a metric explorer with selectable variables, a library explaining what each metric means, comparisons across training periods and tools for exploring fatigue and recovery. I also want the interface to make clear which values were measured, which were calculated and which depend on a model. These are planned extensions of the current foundation, not features I am claiming are all finished today."
+            },
+            {
+                "type": "paragraph",
+                "text": "Eventually, additional sport-specific labs could bring similar perspectives to cycling, strength, mobility and basketball. The next priority, however, is to make the running and recovery tools genuinely useful before spreading development across too many unfinished modules."
+            },
+            {
+                "type": "heading",
+                "text": "Building something I can use every day"
+            },
+            {
+                "type": "paragraph",
+                "text": "I want Training Hub to become part of my own daily routine from January 2027. Regular use should reveal practical problems that may not appear in a development environment: an awkward editing flow, inconsistent totals, confusing filters or missing information after an import. Those are exactly the kinds of problems I want to learn to solve."
+            },
+            {
+                "type": "paragraph",
+                "text": "The near-term roadmap is focused on stability, deeper running analytics, training-load and recovery views, more testing and clearer data handling. I also want to continue learning about backend development, account security and the relationship between local storage and cloud services before making broader claims about availability or reliability."
+            },
+            {
+                "type": "paragraph",
+                "text": "I am not trying to build a perfect training platform in one release. Training Hub is an evolving personal project that connects my athletic goals with professional development. Every feature gives me a chance to improve my understanding of software, and every real training session gives me a chance to test whether that feature is worth having."
+            },
+            {
+                "type": "paragraph",
+                "text": "That is the idea behind Running Coder: build something useful, measure what matters, learn from the feedback and repeat."
+            }
+        ]
+    },
+    {
+        "id": "road-to-barcelona-2027",
+        "title": "Road to Barcelona 2027: Chasing a Faster Marathon",
+        "category": "Road to Barcelona",
+        "date": "2026-12-30",
+        "readTime": "6 min read",
+        "image": "../assets/images/hero-athens.webp",
+        "imageAlt": "Klemen Magajne running the Athens Marathon in 2026",
+        "excerpt": "From Athens to Barcelona: my goals, controlled threshold work, marathon-specific preparation and the training process I want to document.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "The marathon is a strange event. It gives you a clear finish line, but the work required to reach it is never quite as predictable as the number on a race calendar. Every preparation block begins with an idea of what you want to achieve. The interesting part is what happens when that idea meets ordinary life, tired legs, changing weather and hundreds of kilometres of training."
+            },
+            {
+                "type": "paragraph",
+                "text": "My next challenge is Barcelona in 2027, where I am preparing for both the half marathon and the marathon. These races are the focus of my current running block and the beginning of a new series on Running Coder. Rather than documenting only race day, I want to show how the preparation develops, what I am measuring and how my decisions change along the way."
+            },
+            {
+                "type": "heading",
+                "text": "What Athens taught me"
+            },
+            {
+                "type": "paragraph",
+                "text": "On 8 November 2026, I finished the Athens Authentic Marathon in 3:28:37. I was able to maintain a relatively controlled effort through much of the race, but the experience also reminded me how different the final kilometres of a marathon can feel from the opening ones."
+            },
+            {
+                "type": "paragraph",
+                "text": "Athens was not my first marathon. I have previously raced in Berlin, Valencia, Rotterdam and Ljubljana, with Berlin remaining my fastest marathon at around 3:18. My half marathon personal best is 1:26:47 from Ljubljana. Those experiences give me a useful reference point, but I do not want to build a new training programme around past results alone."
+            },
+            {
+                "type": "paragraph",
+                "text": "A marathon result reflects more than fitness. Course profile, pacing, weather, the preparation phase, recovery, fueling and decisions during the race all influence the outcome. My first objective after Athens was therefore to review the process rather than immediately chase another fast time."
+            },
+            {
+                "type": "heading",
+                "text": "Establishing the next target"
+            },
+            {
+                "type": "paragraph",
+                "text": "For Barcelona, my initial half marathon objective is to get under 1:30, with a faster result possible if training and race conditions support it. For the marathon, I would like to move towards 3:10, with 3:15 representing another meaningful step in the right direction. Neither target is a prediction or a requirement to run a certain pace regardless of how the preparation goes."
+            },
+            {
+                "type": "paragraph",
+                "text": "Running a marathon in 3:10 requires an average pace of about 4:30 per kilometre. That number helps frame the specific phase of my training, but it does not mean every session should be performed at that pace. I want to earn the ability to sustain the effort by developing the aerobic base, accumulating suitable marathon-specific work and arriving at the start line healthy and recovered."
+            },
+            {
+                "type": "paragraph",
+                "text": "The half marathon also gives me a valuable opportunity to assess my preparation before the marathon. I am treating it as its own race while considering how the effort and recovery will fit into the wider block."
+            },
+            {
+                "type": "heading",
+                "text": "The transition from Athens"
+            },
+            {
+                "type": "paragraph",
+                "text": "After Athens, I spent several weeks rebuilding my routine using easy running and controlled threshold sessions. I experimented with a single-session approach inspired by Norwegian endurance training, focusing on repeatable efforts rather than treating intervals as time trials."
+            },
+            {
+                "type": "paragraph",
+                "text": "Examples of sessions during that period included three repetitions of ten minutes, four repetitions of six minutes and ten repetitions of two minutes. These workouts helped me observe how pace, heart rate and perceived effort behaved under different structures. A comparison of two three-by-ten-minute sessions showed promising changes, which I will discuss separately in a Running Coder article."
+            },
+            {
+                "type": "paragraph",
+                "text": "The purpose of this phase was not to reach peak marathon fitness. It was to re-establish consistency, improve the quality of my routine and prepare for the more specific demands ahead. Moving from one phase to the next should depend on how I am coping with the work, not simply on the date."
+            },
+            {
+                "type": "heading",
+                "text": "The structure of the preparation"
+            },
+            {
+                "type": "paragraph",
+                "text": "My current approach is organised around a few recurring session types. The exact days can move depending on recovery, work and opportunities to train with others. I usually aim to keep the harder sessions separated, while leaving easy runs genuinely easy."
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Easy runs: the foundation of the week, providing practice and aerobic work without constantly chasing pace.",
+                    "Controlled threshold work: sustained repetitions with stable effort, intended to be repeatable rather than exhausting.",
+                    "Marathon-specific sessions: blocks at an effort relevant to the marathon, introduced and adjusted according to readiness.",
+                    "Long runs: the opportunity to develop endurance, practise fueling and observe how effort changes as the session progresses.",
+                    "Strength and mobility: supplementary work to support movement quality, with the amount adapted to running fatigue.",
+                    "Cycling: an additional aerobic activity when it fits the overall recovery picture, not an automatic extra session on every rest day."
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "The marathon block includes lighter weeks and a taper. I want these periods to be deliberate parts of the plan rather than accidental interruptions after fatigue becomes unmanageable."
+            },
+            {
+                "type": "paragraph",
+                "text": "My recent training week reached approximately 98 kilometres. That reflects my own established running routine and should not be read as a recommendation for another runner. A sustainable amount of training depends on previous training, health, available time and recovery. I will not consider a higher weekly total a success if the important sessions and everyday energy deteriorate."
+            },
+            {
+                "type": "heading",
+                "text": "Measuring preparation rather than predicting everything"
+            },
+            {
+                "type": "paragraph",
+                "text": "One reason I am developing Running Coder Training Hub is to make the training process easier to understand. For Barcelona, I want to look beyond weekly distance and compare sessions that have similar purposes."
+            },
+            {
+                "type": "paragraph",
+                "text": "A controlled threshold workout can be reviewed using the pace and heart rate of its repetitions, how the recoveries felt and whether the effort stayed stable. A marathon-specific session can be compared with a later session of a similar structure. An easy or long run can tell a different story when considered alongside sleep, previous workload, terrain and environmental conditions."
+            },
+            {
+                "type": "paragraph",
+                "text": "The question is not whether every metric improved this week. I want to know whether the overall trend is consistent with the training I am trying to complete. If an easy pace begins to feel more difficult or the quality of my repetitions declines, it may be a reason to reduce the load rather than search for a different metric that makes the week look better."
+            },
+            {
+                "type": "heading",
+                "text": "Preparation away from the track"
+            },
+            {
+                "type": "paragraph",
+                "text": "The training plan also needs room for the rest of life. Eating enough to support the work, getting adequate sleep and allowing time for recovery matter more than squeezing extra kilometres into an already demanding week. I want strength and mobility to remain part of the routine, without letting them compromise important running sessions."
+            },
+            {
+                "type": "paragraph",
+                "text": "I will use familiar food and drinks during longer sessions to practise the approach I may use on race day. I also want to pay attention to discomfort and persistent fatigue, rather than automatically treating them as signs of progress. A missed session can be a reasonable decision. It does not create a debt that must be repaid the next day."
+            },
+            {
+                "type": "heading",
+                "text": "What I plan to share"
+            },
+            {
+                "type": "paragraph",
+                "text": "Road to Barcelona will include training updates, selected interval and marathon-pace sessions, weekly summaries and comparisons with earlier workouts. When a session goes well, I want to explain the context. When it does not, I want to explain what I changed and why."
+            },
+            {
+                "type": "paragraph",
+                "text": "I will also share relevant developments in Training Hub, as the application evolves alongside my own training. It is an opportunity to use real activities to test whether a new chart or analysis feature helps answer a useful question."
+            },
+            {
+                "type": "paragraph",
+                "text": "Barcelona is the destination, but the preparation is the project. I want to arrive at the race knowing that I have built a consistent, thoughtful training block, instead of judging months of work by a single number."
+            },
+            {
+                "type": "paragraph",
+                "text": "Run. Code. Measure. Repeat."
+            }
+        ]
+    },
+    {
+        "id": "norwegian-threshold-training-five-weeks",
+        "title": "Five Weeks of Norwegian Threshold Training: What Changed?",
+        "category": "Performance Analytics",
+        "date": "2026-12-30",
+        "readTime": "6 min read",
+        "image": "../assets/images/threshold-comparison.png",
+        "imageAlt": "Comparison of recorded October and December threshold session pace and heart rate",
+        "excerpt": "Two comparable 3 × 10-minute workouts, a faster pace and lower recorded heart rate — what the numbers suggest and what they cannot prove.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "After completing the Athens Authentic Marathon in November 2026, I wanted to rebuild my running routine around controlled effort and consistency. Instead of making every hard session a test of maximum fitness, I began experimenting with a Norwegian-inspired single-threshold approach. The idea was to accumulate purposeful work while keeping the easy days easy and leaving enough recovery for the next important session."
+            },
+            {
+                "type": "paragraph",
+                "text": "The post-marathon period lasted roughly four to five weeks before the more specific Barcelona preparation began. This article revisits two recorded sessions from either side of Athens and explains what the measurements suggest, what they do not prove and how I want to improve my analysis in future."
+            },
+            {
+                "type": "heading",
+                "text": "What I mean by Norwegian-inspired singles"
+            },
+            {
+                "type": "paragraph",
+                "text": "Norwegian elite endurance training is often associated with extensive easy running, lactate-guided threshold intervals and, in some programmes, two threshold sessions on a single day. Casado and colleagues (2023) describe this approach within a high-volume training model and discuss its possible mechanisms. That literature is useful for understanding the methodology, but it does not show that copying an elite athlete's programme will produce the same result for a recreational runner."
+            },
+            {
+                "type": "paragraph",
+                "text": "My adaptation has been much simpler. I use one controlled threshold workout on a quality day rather than attempting double-threshold days. I have explored different interval lengths while trying to keep the effort steady across the session and to preserve the ability to train again later in the week."
+            },
+            {
+                "type": "paragraph",
+                "text": "I do not currently use blood lactate measurements to determine my training intensity. Therefore, I describe this as Norwegian-inspired threshold work, not a fully lactate-guided Norwegian programme. Heart rate, pace, perceived effort and repeatability help inform my decisions, but they are not direct substitutes for laboratory measurements."
+            },
+            {
+                "type": "paragraph",
+                "text": "Research by Jamnick and colleagues (2020) also highlights limitations in assigning the same relative intensity boundaries to every athlete. A universal heart rate, pace or lactate value cannot tell everyone where their individual threshold lies."
+            },
+            {
+                "type": "heading",
+                "text": "The two sessions"
+            },
+            {
+                "type": "paragraph",
+                "text": "I recorded a three-by-ten-minute threshold workout on 29 October, before Athens, and repeated a similar structure on 2 December. The comparison offers a practical starting point because the work intervals were the same duration, although it was not a controlled experiment."
+            },
+            {
+                "type": "paragraph",
+                "text": "The following numbers come from my recorded training summaries. They are rounded, and I have separated the whole-session averages from the averages during the threshold repetitions."
+            },
+            {
+                "type": "paragraph",
+                "text": "Whole-session averages:"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "29 October: average pace 4:58/km, average heart rate 151 bpm, average running power 253 W.",
+                    "2 December: average pace 4:50/km, average heart rate 144 bpm, average running power 258 W."
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "Threshold repetitions:"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "29 October: average pace approximately 4:28/km, average heart rate approximately 162 bpm.",
+                    "2 December: average pace approximately 4:24/km, average heart rate approximately 156 bpm."
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "The recorded recovery pace also changed from approximately 5:26/km to 5:11/km. These summaries offer useful context, but they do not provide the exact individual repetition values or verify that the two sessions were identical in every detail."
+            },
+            {
+                "type": "heading",
+                "text": "Looking at the changes"
+            },
+            {
+                "type": "paragraph",
+                "text": "The whole-session pace improved by eight seconds per kilometre, and average heart rate was seven beats per minute lower. During the work intervals, average pace was four seconds per kilometre faster, with average heart rate approximately six beats per minute lower."
+            },
+            {
+                "type": "paragraph",
+                "text": "An eight-second change from 4:58/km to 4:50/km is a reduction of roughly 2.7% in time per kilometre. The four-second change between the interval paces is about 1.5%. These percentages describe pace differences only; they are not percentages of fitness improvement."
+            },
+            {
+                "type": "paragraph",
+                "text": "Whole-session average power increased by five watts, from 253 to 258 W. That small change is another piece of context, not a direct measurement of energy expenditure or proof of a change in running economy. It is worth noting that device-derived running power depends on the way the device estimates it."
+            },
+            {
+                "type": "paragraph",
+                "text": "The most encouraging part of the comparison is that the later session was slightly faster while recorded heart rate was lower. That is a combination I want to monitor over time. It may be consistent with improved endurance or the ability to sustain a given effort more comfortably, but it needs to be interpreted alongside the circumstances of each workout."
+            },
+            {
+                "type": "heading",
+                "text": "Why a lower heart rate is not the whole answer"
+            },
+            {
+                "type": "paragraph",
+                "text": "Heart rate responds to exercise intensity, but it also varies with temperature, hydration, sleep, stress, caffeine, previous training and measurement quality. The route and surface can influence pace, and a different recovery structure changes whole-session averages. Without detailed records of all these factors, I cannot assign the observed differences to training alone."
+            },
+            {
+                "type": "paragraph",
+                "text": "The timing of the sessions is another important limitation. The first workout took place before a marathon, while the second one was after the race and part of a return to structured training. Different levels of accumulated fatigue, the marathon itself and the recovery period are all possible influences."
+            },
+            {
+                "type": "paragraph",
+                "text": "This is why I do not want to describe the comparison as proof that five weeks of Norwegian singles improved my threshold. The two dates are approximately five weeks apart, but the period included the Athens Marathon and recovery; it was not an uninterrupted experimental intervention."
+            },
+            {
+                "type": "paragraph",
+                "text": "I also cannot infer an improved lactate threshold or VO2max from two average heart-rate and pace measurements. Those are different physiological concepts that require suitable assessment methods."
+            },
+            {
+                "type": "heading",
+                "text": "How I want to make the next comparison better"
+            },
+            {
+                "type": "paragraph",
+                "text": "One of the goals of Training Hub is to make it easier to analyse similar work blocks rather than comparing unrelated activity summaries. I would like to save a consistent session template, capture the individual repetitions and record a few contextual details."
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Use the same route or treadmill when reasonably possible and record environmental conditions.",
+                    "Compare the actual work intervals separately from easy jogging, warmups and cooldowns.",
+                    "Record heart rate and pace for each repetition and note perceived effort.",
+                    "Note previous training, sleep, soreness and any unusual circumstances.",
+                    "Repeat comparable sessions across multiple weeks, rather than relying on one pair of data points."
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "This would help me investigate whether the pattern is consistent, whether effort stays stable across the repetitions and whether the training is compatible with good recovery."
+            },
+            {
+                "type": "paragraph",
+                "text": "The intention is not to force every workout to use the same pace. Sometimes slowing down is the correct decision. Better data should encourage more thoughtful decisions, not pressure me into turning a controlled workout into a performance test."
+            },
+            {
+                "type": "heading",
+                "text": "What comes next"
+            },
+            {
+                "type": "paragraph",
+                "text": "The coming Barcelona block introduces more marathon-specific work. I want to keep controlled efforts in the programme where appropriate, while allowing long runs and race-relevant training to develop. The individual training week will change based on accumulated fatigue and readiness."
+            },
+            {
+                "type": "paragraph",
+                "text": "The Norwegian Singles Inspired guide in the Human Engine Series translates a similar philosophy into a six-week educational framework for experienced recreational runners. It is not a copy of my personal mileage or an elite programme, and the precise schedule has not been validated in a clinical or training trial."
+            },
+            {
+                "type": "paragraph",
+                "text": "The comparison between October and December gives me an encouraging observation and a useful baseline. It also shows how much context matters when analysing performance. The next step is to collect better observations, compare like with like and continue testing ideas through regular training."
+            },
+            {
+                "type": "heading",
+                "text": "Further reading"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Casado et al. (2023), lactate-guided threshold intervals within high-volume low-intensity training. PubMed: https://pubmed.ncbi.nlm.nih.gov/36900796/",
+                    "Jamnick et al. (2020), limitations of methods for determining exercise intensity. PubMed: https://pubmed.ncbi.nlm.nih.gov/32729096/",
+                    "Seiler (2010), training intensity and duration distribution in endurance athletes. PubMed: https://pubmed.ncbi.nlm.nih.gov/20861519/"
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "These publications provide context for the training principles; they do not validate my individual results."
+            },
+            {
+                "type": "paragraph",
+                "text": "Run. Code. Measure. Repeat."
+            }
+        ]
+    },
+    {
+        "id": "building-basketball-skills-lab",
+        "title": "Building a Basketball Skills Lab from Scratch",
+        "category": "Development Log",
+        "date": "2026-12-30",
+        "readTime": "6 min read",
+        "image": null,
+        "excerpt": "From a workout timer to an exercise library, structured video demonstrations and basketball IQ: building a practical skill-development companion.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "Basketball has always presented a different challenge from endurance sport. When I run, I can organise training around a pace, time or distance target. In basketball, a session might include ball handling, shooting, footwork, finishing, coordination and decision-making. The quality of a movement can matter more than the number of repetitions completed."
+            },
+            {
+                "type": "paragraph",
+                "text": "As a recreational player, I want to improve those skills in a more organised way. I also want to use my programming studies to build something practical. Basketball Skills Lab is the result: an application that started as a workout builder and is gradually becoming a tool for planning, performing and understanding individual basketball practice."
+            },
+            {
+                "type": "heading",
+                "text": "Turning an ordinary timer into an application"
+            },
+            {
+                "type": "paragraph",
+                "text": "The first version had a simple purpose. I wanted to create a workout from a collection of exercises, set the duration for each drill and move through the session without constantly checking a list on paper or resetting a timer."
+            },
+            {
+                "type": "paragraph",
+                "text": "A stopwatch solves part of that problem, but a workout often involves different work durations, optional recovery and a particular exercise order. Once I started experimenting with the idea, it became clear that the application needed to remember more than a number of seconds."
+            },
+            {
+                "type": "paragraph",
+                "text": "In December 2026, I worked on creating and editing workouts, saving and loading sessions, and building a player with pause and skip controls. Completing a workout also needed a clear end state. These may sound like modest features, but they introduced practical questions about application state: what happens when the user pauses, changes exercises or finishes the final drill?"
+            },
+            {
+                "type": "paragraph",
+                "text": "A workout that behaves correctly in normal use and after a few unexpected interactions is more valuable to me than a complicated interface with an unreliable timer."
+            },
+            {
+                "type": "heading",
+                "text": "Organising exercises around skills"
+            },
+            {
+                "type": "paragraph",
+                "text": "My own basketball practice gives me plenty of ideas for the exercise library. I enjoy shooting and playing with friends, but I want to improve my dribbling under pressure, my weaker hand, my finishing and my ability to read a defender."
+            },
+            {
+                "type": "paragraph",
+                "text": "The idea is to organise drills according to their purpose, rather than putting every exercise into one large collection."
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Ball handling: stationary and moving control drills, changes of direction, hesitation and weak-hand practice.",
+                    "Footwork: pivots, controlled stops, jab steps and getting into balanced shooting positions.",
+                    "Finishing: basic layup variations, Mikan-style drills, floaters and movement around the basket.",
+                    "Shooting: technically focused repetitions, footwork into the shot and practice from different locations.",
+                    "Decision-making: reading a defender, creating space and choosing an appropriate passing, driving or shooting option."
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "A short indoor workout with a foam basketball may focus on coordination and control. A court session can include movements that require more space, a basket or a partner. These should not be treated as identical training environments, and the exercise library needs enough information to help the user select suitable drills."
+            },
+            {
+                "type": "paragraph",
+                "text": "The application should support this variety without pretending that one fixed routine is appropriate for every player."
+            },
+            {
+                "type": "heading",
+                "text": "Why demonstrations need more than a video link"
+            },
+            {
+                "type": "paragraph",
+                "text": "The next major development area grew from a practical problem. I often find a useful drill inside a longer basketball tutorial, but I do not necessarily want to watch the entire tutorial every time I practise that movement."
+            },
+            {
+                "type": "paragraph",
+                "text": "I started designing a Video Inbox for gathering educational video links and connecting them to specific drills. The goal is to preserve the original source while allowing the application to refer to the relevant portion of the video."
+            },
+            {
+                "type": "paragraph",
+                "text": "For example, one tutorial might demonstrate a basic stationary dribble, a more difficult variation and a movement into a shooting position. Rather than duplicating the whole video three times, I want these exercises to reference different segments of the same source."
+            },
+            {
+                "type": "paragraph",
+                "text": "The underlying relationship can be expressed using an exercise identifier, a video identifier and start and end times. This makes it possible to connect one video with several drills and, eventually, support multiple demonstrations of the same exercise."
+            },
+            {
+                "type": "paragraph",
+                "text": "YouTube link normalisation has been part of the development work. I would also like to handle other platforms in future, although their player behaviour and embedding restrictions may require different approaches. The application should respect source permissions and platform limitations instead of assuming every video can be downloaded or embedded."
+            },
+            {
+                "type": "paragraph",
+                "text": "The longer source video belongs on the exercise detail page, where it provides context. A short demonstration during the Workout Player could help the user remember the movement without repeatedly leaving the session. That is an area I want to refine further; video playback and segment behaviour still need testing across devices."
+            },
+            {
+                "type": "heading",
+                "text": "Building the data structure"
+            },
+            {
+                "type": "paragraph",
+                "text": "Basketball Skills Lab uses Python and Flet for the application, with SQLite as a local database. I have also worked with Supabase for cloud storage and account-related features. Email sign-in and confirmation have been part of that development."
+            },
+            {
+                "type": "paragraph",
+                "text": "Working with the exercise library has taught me why a database structure matters even in a seemingly simple workout app. Exercises, workout templates, ordered workout items, video references and exercise segments all represent different kinds of information. If they are stored without clear relationships, adding a new feature can become unnecessarily difficult."
+            },
+            {
+                "type": "paragraph",
+                "text": "A workout template should be able to refer to an exercise without requiring the same exercise description to be copied into every session. Similarly, a video source can be reused without duplicating the link. Details such as duration or rest may belong to a particular workout item rather than the exercise itself."
+            },
+            {
+                "type": "paragraph",
+                "text": "These are design ideas that I am putting into practice as the project develops. I am still learning how to maintain consistent data, manage changes to the database and build account functionality responsibly."
+            },
+            {
+                "type": "heading",
+                "text": "Practising basketball IQ"
+            },
+            {
+                "type": "paragraph",
+                "text": "The project also has an educational direction. A player can become comfortable with a movement in isolation and still struggle to decide when to use it during a game. That is why I want to include a Basketball IQ section alongside the exercise library."
+            },
+            {
+                "type": "paragraph",
+                "text": "Topics I want to explore include floor spacing, reading the defender, understanding offensive and defensive situations and recognising when an action creates a better opportunity for a teammate."
+            },
+            {
+                "type": "paragraph",
+                "text": "This part of the application should not simply present drills with longer descriptions. It could eventually contain short lessons, diagrams and situational questions, with an emphasis on understanding the purpose of a decision."
+            },
+            {
+                "type": "paragraph",
+                "text": "Not all of these features are complete. My current priority is to build a reliable foundation for creating workouts, organising exercises and connecting useful demonstrations. The educational resources and richer game diagrams will be expanded gradually."
+            },
+            {
+                "type": "heading",
+                "text": "The next development milestones"
+            },
+            {
+                "type": "paragraph",
+                "text": "I want the workout player to provide clear visual feedback while a session is running. Additional ideas include optional audio cues, exercise-specific rest settings, a completed-workout summary and a more convenient way to preview videos. Exporting and importing workout templates could help organise routines across devices."
+            },
+            {
+                "type": "paragraph",
+                "text": "The main challenge is deciding which features actually improve practice. An elaborate tool may look impressive but introduce more complexity than a player needs during a short session. Using the application in my own training is the best way to identify where the experience needs to become simpler."
+            },
+            {
+                "type": "paragraph",
+                "text": "Basketball Skills Lab is not designed to replace a coach or game experience. It is a personal practice companion and a software development project. It helps me learn about programming through real requirements while giving my basketball routine more structure."
+            },
+            {
+                "type": "paragraph",
+                "text": "It is another part of the Running Coder ecosystem, connected by the same idea: identify a useful problem, build a workable solution, observe how it performs and continue improving it."
+            }
+        ]
+    },
+    {
+        "id": "optimizing-the-human-engine",
+        "title": "Optimizing the Human Engine: Beyond Running Faster",
+        "category": "Training Science",
+        "date": "2026-12-30",
+        "readTime": "7 min read",
+        "image": null,
+        "excerpt": "A broader view of sustainable performance through training, recovery, strength, fueling, data and continuous learning.",
+        "content": [
+            {
+                "type": "paragraph",
+                "text": "When people talk about improving endurance performance, the conversation often starts with pace, race results and training volume. Those are visible outcomes, and they are easy to compare. But there is another side to the process: what allows a person to perform consistently, recover from the work, solve problems and keep learning over time?"
+            },
+            {
+                "type": "paragraph",
+                "text": "Optimizing the Human Engine is the phrase at the centre of Running Coder. I use it as a way to connect sport, technology, data and everyday habits. It is not about turning the body into a machine or trying to maximise every metric. It is about building a more thoughtful relationship with training, recovery and development."
+            },
+            {
+                "type": "heading",
+                "text": "The engine is more than the workout"
+            },
+            {
+                "type": "paragraph",
+                "text": "Endurance training provides a stimulus. The schedule, duration and intensity of that work influence what the body is being asked to do. But the ability to adapt also depends on the conditions in which training takes place."
+            },
+            {
+                "type": "paragraph",
+                "text": "A demanding run can be valuable when it fits the athlete's preparation and recovery. The same run may be unsuitable when someone is ill, unusually fatigued or dealing with a developing injury. That is why I want Running Coder to focus on decisions rather than simply provide a collection of difficult workouts."
+            },
+            {
+                "type": "paragraph",
+                "text": "A review by Stephen Seiler (2010) describes the importance of substantial low-intensity training in successful endurance practice. Research also shows that intensity classification is not straightforward: Jamnick and colleagues (2020) discuss why fixed percentages can put different people in different physiological intensity domains."
+            },
+            {
+                "type": "paragraph",
+                "text": "For me, these ideas support a practical approach. Easy sessions should be easy enough to fit into the wider routine, while more demanding work should have an identifiable purpose. A particular distribution or zone model is not a universal rule that everyone must follow."
+            },
+            {
+                "type": "heading",
+                "text": "Recovery as part of the system"
+            },
+            {
+                "type": "paragraph",
+                "text": "Recovery should not be something an athlete earns after completing a perfect week. It is one of the conditions that allow a week to be productive in the first place."
+            },
+            {
+                "type": "paragraph",
+                "text": "Sleep is one of the most obvious examples. I want to make enough time for it and pay attention to how I feel, rather than assuming I can compensate for several poor nights with motivation. The 2021 athlete sleep consensus by Walsh and colleagues emphasises individual sleep needs and the importance of identifying barriers to good sleep."
+            },
+            {
+                "type": "paragraph",
+                "text": "In a training diary, I find it useful to record whether I woke up rested, whether soreness is accumulating and how normal easy running feels. A wearable device can add information, but a recovery score is not a diagnosis. If I feel unwell or notice a concerning pattern, the response may be rest or professional advice rather than attempting to improve a watch-generated score."
+            },
+            {
+                "type": "paragraph",
+                "text": "Lighter training weeks are another part of my approach. A lighter calendar does not guarantee recovery, but it gives me an opportunity to reassess how I have responded to previous work."
+            },
+            {
+                "type": "heading",
+                "text": "Fueling the work"
+            },
+            {
+                "type": "paragraph",
+                "text": "Training requires energy, and I want my everyday eating habits to support the demands I place on my body. This means regular meals, adequate food and fluid, and an approach to carbohydrate and protein that fits the activity rather than a restrictive set of rules."
+            },
+            {
+                "type": "paragraph",
+                "text": "The joint position statement on nutrition and athletic performance by Thomas, Erdman and Burke (2016) describes how nutrition strategies can support both performance and recovery. The specific requirements vary across sports, training durations and individuals."
+            },
+            {
+                "type": "paragraph",
+                "text": "In practice, I want to make sure that a demanding workout is followed by enough food, that I know which familiar foods work before longer runs and that I practise the fueling approach I may use during races. On hot or long sessions, access to fluids and the ability to drink appropriately deserve attention."
+            },
+            {
+                "type": "paragraph",
+                "text": "The goal is not to train on as little fuel as possible. It is to support the work, recovery and normal daily functioning. Individual nutritional needs or persistent problems with energy and recovery are better evaluated with a qualified sports dietitian or healthcare professional."
+            },
+            {
+                "type": "heading",
+                "text": "Strength and mobility beyond running"
+            },
+            {
+                "type": "paragraph",
+                "text": "Running is a repeated movement pattern, and strength training provides a way to work on additional physical capacities. A systematic review by Blagrove and colleagues (2018) examined the effects of strength training on distance-running performance factors and supports the potential value of appropriately designed strength work."
+            },
+            {
+                "type": "paragraph",
+                "text": "My available equipment includes a kettlebell, and I enjoy practical exercises such as supported single-leg movements, controlled hip hinges and core work. I also spend time on mobility, especially when long periods of sitting at a computer leave me feeling stiff."
+            },
+            {
+                "type": "paragraph",
+                "text": "I do not want to make every supplementary session demanding. The amount and timing should fit the rest of the week. A challenging strength session that affects the next running workout may need to be moved or reduced. Mobility work should use an appropriate range of motion rather than forcing a position through pain."
+            },
+            {
+                "type": "paragraph",
+                "text": "Basketball and cycling introduce other movement patterns and challenges. They help keep my training interesting, but adding more sports also means paying attention to the overall demands of the routine."
+            },
+            {
+                "type": "heading",
+                "text": "Using data without becoming dependent on it"
+            },
+            {
+                "type": "paragraph",
+                "text": "One of my favourite parts of endurance training is the opportunity to explore data. Heart rate, running pace, cycling power, distance, duration and perceived effort can help describe different aspects of a workout. The important question is not whether the application can display a number, but what decision that number can help inform."
+            },
+            {
+                "type": "paragraph",
+                "text": "A similar running pace with a lower heart rate may be an encouraging observation, but it needs context. Environmental conditions, fatigue, fueling, route and measurement accuracy can all affect the result. A cycling power value can be relevant in one session while a running power estimate may require a different interpretation."
+            },
+            {
+                "type": "paragraph",
+                "text": "That distinction is part of the vision for Training Hub. I want the application to help organise measurements, explain how values are calculated and make uncertainty visible. A model-generated score should not be presented as if it were a direct physiological measurement."
+            },
+            {
+                "type": "paragraph",
+                "text": "I also want to keep room for qualitative information. Did a particular session feel controlled? Was I mentally tired after a long day? Was the surface different from my usual route? Such notes can explain observations that might otherwise appear mysterious in a chart."
+            },
+            {
+                "type": "heading",
+                "text": "The connection with software development"
+            },
+            {
+                "type": "paragraph",
+                "text": "The way I approach learning programming is beginning to resemble the way I approach training."
+            },
+            {
+                "type": "paragraph",
+                "text": "A large goal becomes manageable when I break it into smaller tasks. A bug is a reason to identify an assumption that did not hold. A feature that works in a small test still needs to be evaluated in normal use. When a project becomes difficult to maintain, adding more features may not be the best next step."
+            },
+            {
+                "type": "paragraph",
+                "text": "These are lessons I am learning through Training Hub, Basketball Skills Lab and the Running Coder website. I want to record not only what I build but also the decisions and problems behind it. That is the purpose of building in public: improvement does not need to be hidden until the result is perfect."
+            },
+            {
+                "type": "heading",
+                "text": "Where the Human Engine Series fits"
+            },
+            {
+                "type": "paragraph",
+                "text": "The Human Engine Series is an educational extension of this philosophy. The first two guides, The Aerobic Base and Norwegian Singles Inspired, are structured around six-week programmes and include guidance on effort, adaptation, recovery and keeping a training diary."
+            },
+            {
+                "type": "paragraph",
+                "text": "They are offered as practical starting frameworks, not tested interventions that guarantee a performance change. The two guides also serve different audiences. Someone establishing a consistent aerobic routine does not automatically need the same workload or intensity as an experienced runner who is already comfortable with controlled intervals."
+            },
+            {
+                "type": "paragraph",
+                "text": "I want to expand these resources over time with clear explanations, training files and practical examples. Access to the initial guides does not require a membership. Voluntary support through Buy Me a Coffee helps support future tools, educational content and the running costs of the project."
+            },
+            {
+                "type": "heading",
+                "text": "Further reading"
+            },
+            {
+                "type": "list",
+                "items": [
+                    "Seiler (2010), training intensity and duration distribution: https://pubmed.ncbi.nlm.nih.gov/20861519/",
+                    "Jamnick et al. (2020), exercise-intensity determination: https://pubmed.ncbi.nlm.nih.gov/32729096/",
+                    "Walsh et al. (2021), sleep and the athlete: https://pubmed.ncbi.nlm.nih.gov/33144349/",
+                    "Thomas, Erdman and Burke (2016), nutrition and athletic performance: https://pubmed.ncbi.nlm.nih.gov/26891166/",
+                    "Blagrove et al. (2018), strength training and distance running: https://pubmed.ncbi.nlm.nih.gov/29249083/"
+                ]
+            },
+            {
+                "type": "paragraph",
+                "text": "The purpose of these references is to help readers explore the underlying principles. They do not establish that one exact training programme will work for everyone."
+            },
+            {
+                "type": "paragraph",
+                "text": "Optimizing the Human Engine means adapting the process to the person, not forcing the person to fit the process. The long-term goal is to build something sustainable: a routine that makes space for training, recovery, learning and the rest of life."
+            },
+            {
+                "type": "paragraph",
+                "text": "Run. Code. Measure. Repeat."
             }
         ]
     },
@@ -92,40 +933,153 @@
         "id": "introducing-running-coder-academy",
         "title": "Introducing Running Coder Academy",
         "category": "Development Log",
-        "date": "2026-12-22",
-        "readTime": "2 min read",
+        "date": "2026-12-31",
+        "readTime": "6 min read",
         "image": null,
-        "excerpt": "A new library of training plans, structured workouts and educational resources for endurance athletes.",
+        "excerpt": "Explore the first Human Engine Series guides, six free indoor cycling workouts and the philosophy behind Running Coder Academy — accessible resources for a sustainable training journey.",
         "content": [
             {
                 "type": "paragraph",
-                "text": "Running Coder Academy is a new project designed to organize practical training resources for runners, cyclists and endurance athletes."
+                "text": "Finding a training plan is easy. Finding a resource that explains why the sessions are there, how to control their intensity and what to do when the plan does not fit your life is more difficult. Running Coder Academy is my attempt to build a small, practical library that addresses those questions."
+            },
+            {
+                "type": "paragraph",
+                "text": "It is part of the wider Running Coder project, where I bring together endurance sport, software development and performance data. I want the Academy to be a place where athletes can discover useful training resources, understand the thinking behind them and choose a starting point that suits their experience."
+            },
+            {
+                "type": "paragraph",
+                "text": "The first release is intentionally focused. Instead of publishing dozens of unfinished plans, I am starting with two complete running guides and six structured indoor cycling workouts. More resources will be added only when they are ready to use."
             },
             {
                 "type": "heading",
-                "text": "Planned Resources"
+                "text": "The Human Engine Series"
+            },
+            {
+                "type": "paragraph",
+                "text": "The Human Engine Series is a collection of downloadable training guides built around a practical approach to endurance development. Each guide combines a structured six-week programme with explanations of training principles, intensity, recovery, strength, mobility and adaptation."
+            },
+            {
+                "type": "paragraph",
+                "text": "Both first editions contain 36 pages and are available in two formats: a dark digital edition for reading on a screen and a light edition designed for printing. The programme content is the same in both formats."
+            },
+            {
+                "type": "paragraph",
+                "text": "The purpose of these guides is not to promise a certain race time or offer the same prescription to every athlete. They are educational frameworks with a defined starting point. Each reader needs to consider their recent training, health, available time and recovery before following a programme."
+            },
+            {
+                "type": "heading",
+                "text": "Guide 001: The Aerobic Base"
+            },
+            {
+                "type": "paragraph",
+                "text": "The first guide focuses on building a stronger aerobic foundation. It is designed for recreational runners who already have a reasonably consistent running routine and want to develop it in a structured way."
+            },
+            {
+                "type": "paragraph",
+                "text": "The six-week schedule uses four running days each week, combining easy sessions, longer aerobic runs and optional relaxed strides. There is also a lighter week to allow the athlete to reassess how the previous work has been absorbed."
+            },
+            {
+                "type": "paragraph",
+                "text": "The guide explains how to monitor easy effort using pace, heart rate, perceived exertion and breathing. It encourages runners to choose a sustainable effort rather than turning a comfortable session into an unplanned tempo run. The emphasis is on consistency and the ability to return to training without accumulating unnecessary fatigue."
+            },
+            {
+                "type": "paragraph",
+                "text": "A beginning runner who has not yet established a continuous running routine should not assume that this particular programme is the right starting point. A smaller workload or walk-run approach may be more appropriate."
+            },
+            {
+                "type": "heading",
+                "text": "Guide 002: Norwegian Singles Inspired"
+            },
+            {
+                "type": "paragraph",
+                "text": "The second guide explores controlled single-session threshold training. It is inspired by the principles associated with Norwegian endurance training but has been adapted into a recreational framework rather than an imitation of elite volume or double-threshold days."
+            },
+            {
+                "type": "paragraph",
+                "text": "The programme has five running days per week, with two controlled threshold sessions in most weeks, easy running and an easy long run. A lighter fourth week reduces both volume and the quality-work demand."
+            },
+            {
+                "type": "paragraph",
+                "text": "I wanted this resource to explain the purpose of controlled repetitions, not simply provide a collection of hard intervals. It includes guidance on using perceived effort, pace and heart rate, along with explanations of the limits of these measurements. It does not claim that a universal heart-rate target or a fixed pace identifies everyone's physiological threshold."
+            },
+            {
+                "type": "paragraph",
+                "text": "This guide is intended for experienced runners who already tolerate a consistent five-day routine and are familiar with controlled interval training. It is not automatically the next step after completing the aerobic base guide."
+            },
+            {
+                "type": "paragraph",
+                "text": "The exact programmes in the Human Engine Series are original Running Coder templates informed by published research, rather than individually tested scientific interventions. Their reference sections identify the sources behind the underlying principles."
+            },
+            {
+                "type": "heading",
+                "text": "The indoor cycling workout library"
+            },
+            {
+                "type": "paragraph",
+                "text": "Running Coder Academy also includes a small collection of structured cycling sessions for indoor training. These are downloadable ZWO files, with power targets expressed as fractions of the cyclist's own functional threshold power (FTP)."
+            },
+            {
+                "type": "paragraph",
+                "text": "The first six workouts cover different purposes:"
             },
             {
                 "type": "list",
                 "items": [
-                    "Beginner running programs",
-                    "Aerobic base training plans",
-                    "Race-specific preparation",
-                    "Indoor cycling workouts",
-                    "Strength, core and mobility routines"
+                    "Recovery Spin: 45 minutes, with a relaxed main block at 55% FTP.",
+                    "Aerobic Engine: 60 minutes, with a steady main block at 68% FTP.",
+                    "Endurance Builder: 90 minutes, with a longer steady block at 68% FTP.",
+                    "Sweet Spot 3 x 12: 60 minutes, including three 12-minute repetitions at 90% FTP.",
+                    "Threshold 3 x 10: 60 minutes, including three 10-minute repetitions at 97% FTP.",
+                    "VO2 Max 5 x 3: 50 minutes, including five 3-minute repetitions at 112% FTP."
                 ]
             },
             {
+                "type": "paragraph",
+                "text": "The stated percentages refer to the programmed work blocks, not to the average power for the complete session. Warmups, cooldowns and recovery intervals are included in the files. The harder sessions are intended for cyclists accustomed to that type of work."
+            },
+            {
+                "type": "paragraph",
+                "text": "The Academy page provides the individual downloads and a link to Zwift's custom workout import instructions. The files are intended for compatible platforms; the way custom workouts are imported or displayed may vary between applications. Riders should use a current, appropriate FTP and adjust or skip a session if it does not fit their readiness."
+            },
+            {
                 "type": "heading",
-                "text": "Starting With the Basics"
+                "text": "Learn, record and adapt"
             },
             {
                 "type": "paragraph",
-                "text": "The first planned releases are an eight-week beginner running program and a six-week aerobic base builder."
+                "text": "One important feature of the running guides is the training diary. I want readers to record not only whether they completed the planned session, but how it felt, how they recovered and what they would change the following week."
             },
             {
                 "type": "paragraph",
-                "text": "Both resources are planned as free PDF downloads. Future development will include structured workout files and integration with Training Hub."
+                "text": "A programme should support decisions rather than replace them. If a workout needs to be shortened, moved or skipped, it can still be a productive training decision. Keeping some simple records of effort, duration and recovery can help make the next choice more informed."
+            },
+            {
+                "type": "paragraph",
+                "text": "This is also where the Academy connects with my other projects. Running Coder Insights provides personal training reflections and educational articles, while Training Hub is the application I am developing to organise activity data and explore performance metrics. I hope the resources and software will complement each other over time, although automatic guide-to-app integration is a future idea rather than a finished feature."
+            },
+            {
+                "type": "heading",
+                "text": "Free access and what comes next"
+            },
+            {
+                "type": "paragraph",
+                "text": "The first two guides and six cycling workouts are free. There is no membership fee or required contribution. I would rather begin by making useful resources available, learning which ones people find valuable and improving the library gradually."
+            },
+            {
+                "type": "paragraph",
+                "text": "Anyone who wants to support the project can make an optional one-time contribution through Buy Me a Coffee. That support may help fund better measurement tools, content creation, software development and website maintenance. It is not a condition for downloading the resources."
+            },
+            {
+                "type": "paragraph",
+                "text": "Future additions may include additional running programmes, structured cycling workouts, practical strength and mobility resources and deeper explanations of training and performance data. I want to publish them when they have useful content and working downloads, rather than fill the page with promises."
+            },
+            {
+                "type": "paragraph",
+                "text": "Explore the Academy on runningcoder.dev and choose the resource that fits your current training. The library is small at launch, but it is designed to grow with the project."
+            },
+            {
+                "type": "paragraph",
+                "text": "Run. Code. Measure. Repeat."
             }
         ]
     }

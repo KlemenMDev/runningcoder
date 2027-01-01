@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Running Coder</author>
+  <name>RC 003 Endurance Builder</name>
+  <description>Long steady aerobic ride. Use a sustainable effort and appropriate fueling and fluids. Free workout from runningcoder.dev. Set a current FTP; this is a general workout, not individual coaching.</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.65" />
+    <SteadyState Duration="4200" Power="0.68" />
+    <Cooldown Duration="600" PowerLow="0.65" PowerHigh="0.45" />
+  </workout>
+</workout_file>

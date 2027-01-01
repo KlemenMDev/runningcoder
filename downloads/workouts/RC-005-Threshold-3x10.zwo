@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workout_file>
+  <author>Running Coder</author>
+  <name>RC 005 Threshold 3x10</name>
+  <description>Three 10 minute intervals at 97 percent FTP, with 5 minute recoveries. For experienced cyclists accustomed to threshold work. Free workout from runningcoder.dev. Set a current FTP; this is a general workout, not individual coaching.</description>
+  <sportType>bike</sportType>
+  <workout>
+    <Warmup Duration="720" PowerLow="0.45" PowerHigh="0.78" />
+    <SteadyState Duration="600" Power="0.97" />
+    <SteadyState Duration="300" Power="0.55" />
+    <SteadyState Duration="600" Power="0.97" />
+    <SteadyState Duration="300" Power="0.55" />
+    <SteadyState Duration="600" Power="0.97" />
+    <Cooldown Duration="480" PowerLow="0.6" PowerHigh="0.4" />
+  </workout>
+</workout_file>

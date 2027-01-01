@@ -496,3 +496,15 @@ h3 {
     }
 
 }
+
+.brand img {
+    width: 64px;
+    height: 64px;
+}
+
+@media (max-width: 600px) {
+    .brand img {
+        width: 54px;
+        height: 54px;
+    }
+}
